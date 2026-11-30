@@ -1,0 +1,1812 @@
+[
+  {
+    "orden": 1,
+    "nombreUi": "Portada / inicio INAPI",
+    "url": "https://www.inapi.cl/",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/",
+        "sections": [
+          {
+            "titulo": "Conoce y utiliza",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Conoce más",
+                "href": "/protege-tu-idea/pirateria-y-falsificacion",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Patentes",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "BUSCADOR DE PATENTES",
+                "href": "https://buscadorpatentes.inapi.cl/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Cómo registrar una patente",
+                "href": "/patentes/para-informarse?acordeon=13",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Ingresa tu solicitud",
+                "href": "https://tramites.inapi.cl/Account/Login?ReturnUrl=%2FPatent%2FPatentApplication%2FIndexUtilityModelOrPatent",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Marcas",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "BUSCADOR DE marcas",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Cómo registrar una marca",
+                "href": "/marcas/para-informarse?acordeon=3",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Ingresa tu solicitud",
+                "href": "https://tramites.inapi.cl/Account/Login?ReturnUrl=%2FTrademark%2FTrademarkApplication%2FIndexTrademark",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Notificaciones diarias",
+                "href": "/notificaciones-diarias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Preguntas frecuentes",
+                "href": "/preguntas-frecuentes/propiedad-industrial",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "El documento reúne recomendaciones para promover lenguajes, imágenes y diseños inclusivos en el proceso de creación y registro de marcas.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Tras un Bootcamp intensivo realizado junto a ANID, la empresa de base científico-tecnológica accedió a una asesoría especializada con INAPI para estructurar su estrategia de propiedad intelectual y evaluar su protección a nivel global.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Durante septiembre y octubre, el Programa Desarrollo Productivo Sostenible (DPS) sostuvo reuniones con empresas de hidrógeno verde, litio y manufactura sustentable, consolidando una red directa de colaboración con actores relevantes de la industria nacional.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Ver todas las noticias",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Ver todas las noticias",
+                "href": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "PRODUCTIVO SOSTENIBLE",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Acceder",
+                "href": "https://dps.inapi.cl/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "imagen",
+                "texto": "(sin alt)",
+                "href": "/images/default-source/2026/home/banner/productivo-sostenible-desk.png?sfvrsn=cf052f24_1",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              }
+            ]
+          },
+          {
+            "titulo": "Guías para usuarios",
+            "items": [
+              {
+                "tipo": "imagen",
+                "texto": "(sin alt)",
+                "href": "/images/default-source/2025/home/banner/banner-png.png?sfvrsn=430f8084_1",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Descargar guía de marcas",
+                "href": "/docs/default-source/2025-doc/home/guía-inapi_marcas-(1).pdf?sfvrsn=a12ca5b3_1",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Descargar guía de patentes",
+                "href": "/docs/default-source/2025-doc/home/guía-inapi_patentes-(1).pdf?sfvrsn=956e4_1",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              }
+            ]
+          },
+          {
+            "titulo": "Programa de asistencia a inventores",
+            "items": [
+              {
+                "tipo": "imagen",
+                "texto": "(sin alt)",
+                "href": "/images/default-source/2026/home/banner/pc-banner--programa.jpg",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Accede aquí",
+                "href": "https://sites.google.com/inapi.cl/pai2026/inicio",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Cuenta Pública 2026",
+            "items": [
+              {
+                "tipo": "imagen",
+                "texto": "(sin alt)",
+                "href": "/images/default-source/2026/cuenta-publica/banner-cuenta-publica-2026-pc.png",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Acceder",
+                "href": "/cuenta-publica-2026",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 2,
+    "nombreUi": "Marcas",
+    "url": "https://www.inapi.cl/marcas",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/marcas",
+        "sections": [
+          {
+            "titulo": "Marcas",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Home",
+                "href": "/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Para Informarse",
+            "items": [
+              {
+                "tipo": "botón",
+                "texto": "Menú de webReader",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readclass=rs&url=https://www.inapi.cl/marcas",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Qué es una marca",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Qué es una marca Una marca es todo signo susceptible de representación gráfica, capaz de distinguir en el mercado productos, servicios o establecimientos comerciales o industriales.",
+                "href": "/marcas/para-informarse?acordeon=1",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Ventajas de registrar una marca",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Ventajas de registrar una marca Los consumidores al momento de adquirir un producto o servicio, eligen una determinada marca debido a que tiene asociada una calidad y características determinadas.",
+                "href": "/marcas/para-informarse?acordeon=2",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Cómo registrar una marca",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Cómo registrar una marca El procedimiento para registrar una marca comercial en Chile comprende básicamente tres etapas: ingreso y examen de forma de la solicitud, trámite de la publicación del extracto en el Diario Oficial y examen de fondo de la solicitud.",
+                "href": "/marcas/para-informarse?acordeon=3",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Tasas nacionales",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Tasas nacionales Los pagos se dividen en dos etapas: al inicio de la solicitud 1 UTM por cada clase solicitada, al final del trámite 2 UTM por cada clase concedida, y adicional se debe pagar la publicación en el Diario Oficial.",
+                "href": "/marcas/para-informarse?acordeon=4",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Buscadores",
+            "items": [
+              {
+                "tipo": "botón-enlace",
+                "texto": "Buscar en Base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Notificaciones Diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Otros Buscadores",
+                "href": "/marcas/buscadores",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Marcas según su tipo",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Categoría de Marca Revisa si es para tu negocio, una asociación, un sello o certificación (por ejemplo, de calidad, origen, etc.) o un eslogan publicitario.",
+                "href": "/marcas/marcas-segun-su-tipo/categoria-de-la-marca?acordeon=1",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Tipo de Marca Revisa si tu marca es una palabra, un logo, ambos combinados u otro formato especial.",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-marca",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Tipo de Cobertura Revisa si vas a proteger: Productos - Servicios - Productos y servicios.",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-cobertura",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Trámites",
+            "items": [
+              {
+                "tipo": "imagen",
+                "texto": "Imagen de fondo",
+                "href": "/assets/images/bg-g.jpg",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Solicitud Nueva",
+                "href": "/marcas/tramites/solicitud-nueva",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Renovación",
+                "href": "/marcas/tramites/renovacion",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Anotación",
+                "href": "/marcas/tramites/anotacion",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Títulos y Certificados",
+                "href": "/marcas/tramites/titulos-y-certificados",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 3,
+    "nombreUi": "Patentes",
+    "url": "https://www.inapi.cl/patentes",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/patentes",
+        "sections": [
+          {
+            "titulo": "Patentes",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Home",
+                "href": "/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Para Informarse",
+            "items": [
+              {
+                "tipo": "botón",
+                "texto": "Menú de webReader",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readclass=rs&url=https://www.inapi.cl/patentes",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Qué es una Patente",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Qué es una Patente Las patentes, también conocidas con el nombre de patentes de invención, son el medio más generalizado que existe para proteger los derechos de los inventores.",
+                "href": "/patentes/para-informarse?acordeon=1",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Ventajas de Registrar una Patente",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Ventajas de Registrar una Patente Según acuerdos internacionales, las patentes se pueden obtener sobre cualquier invención sea un proceso o un producto en todos los ámbitos de la tecnología (p.ej. mecánica, eléctrica, biotecnología, farmacia o química).",
+                "href": "/patentes/para-informarse?acordeon=2",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Requisitos para obtener una patente",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Requisitos para obtener una patente Existen tres criterios fundamentales de patentabilidad. Estos son que el invento cuente con el elemento de la novedad; el segundo criterio establece que exista un elemento inventivo, y el tercero dice que puede ser aplicado el invento industrialmente.",
+                "href": "/patentes/para-informarse?acordeon=3",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Tasas nacionales",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Tasas nacionales Acceda al cuadro actualizado de valores, según el tipo de derecho.",
+                "href": "/patentes/para-informarse?acordeon=4",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "BUSCADORES",
+            "items": [
+              {
+                "tipo": "botón-enlace",
+                "texto": "BUSCADOR EN BASE DE DATOS",
+                "href": "https://buscadorpatentes.inapi.cl/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "NOTIFICACIONES DIARIAS",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Otros Buscadores",
+                "href": "/patentes/buscadores",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "TIPOS DE PATENTES",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Invención Protege creaciones técnicas nuevas dándote el derecho exclusivo para explotarlas comercialmente o impedir que otros las usen.",
+                "href": "/patentes/tipos-de-patentes/invercion",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Modelos de Utilidad Protegen mejoras funcionales a productos u objetos ya existentes.",
+                "href": "/patentes/tipos-de-patentes/modelo-de-utilidad",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Diseños Protege la forma estética o el aspecto visual único de un producto que sirve de patrón para fabricar otras unidades.",
+                "href": "/patentes/tipos-de-patentes/disenos",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Esquemas de trazado o topografías de circuitos integrados Protegen la forma en que están organizados los componentes dentro de un circuito o chip electrónico.",
+                "href": "/patentes/tipos-de-patentes/esquema-de-trazados-o-topografias-de-circuitos-integrados",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "TRÁMITES",
+            "items": [
+              {
+                "tipo": "imagen",
+                "texto": "Imagen de fondo",
+                "href": "/assets/images/bg-tramites.jpg",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Tramitación Patente",
+                "href": "/patentes/tramites/tramitacion-de-patentes",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Títulos y Certificados",
+                "href": "/patentes/tramites/titulos-y-certificados",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Recursos para Usuarios",
+                "href": "/patentes/tramites/recursos-para-usuarios",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Guías Global PPH",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Guías Global PPH",
+                "href": "#menu2",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Guías PPH EPO-INAPI Guías INAPI - SIPO",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Guías PPH EPO-INAPI",
+                "href": "/docs/default-source/2023/patentes/guias-pph/guia_pph_epo_20231124-(1).pdf",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Guías INAPI - SIPO",
+                "href": "/docs/default-source/default-document-library/guia-pph-inapi-sipo.pdf",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Guías PPH INAPI - IMPI Guías PPH INAPI - INDECOPI",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Guías PPH INAPI - IMPI",
+                "href": "/docs/default-source/default-document-library/articles-9130_recurso_12949a424813b45a79ac8177b3ae09e02.pdf",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Guías PPH INAPI - INDECOPI",
+                "href": "/docs/default-source/default-document-library/articles-9132_recurso_15074359ad566477da0b5b071c194cda9.pdf",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Guías PPH INAPI - SIC",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Guías PPH INAPI - SIC",
+                "href": "/docs/default-source/default-document-library/articles-9134_recurso_1170ae93074964693ab30324197f50bd3.pdf",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Guía Global PPH en español Guía Global PPH en inglés",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Guía Global PPH en español",
+                "href": "https://www.inapi.cl/docs/default-source/default-document-library/pph_esp.pdf?sfvrsn=60feafba_0",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              },
+              {
+                "tipo": "descarga",
+                "texto": "Guía Global PPH en inglés",
+                "href": "https://www.inapi.cl/docs/default-source/default-document-library/pph_ing.pdf?sfvrsn=212d8920_0",
+                "notaLc133": "Enlace a un único archivo visible en esta vista; no convive con otra versión del mismo documento de otro año sin rótulo de archivo."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 4,
+    "nombreUi": "Acerca de INAPI",
+    "url": "https://www.inapi.cl/acerca-de/inapi",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/acerca-de/inapi",
+        "sections": [
+          {
+            "titulo": "Visión",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "INAPI será una institución referente a nivel mundial en el registro, gestión, promoción y calidad de la propiedad industrial, constituyéndola en un motor del emprendimiento e innovación con el fin de incrementar la productividad y diversificación de la economía del país.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "imagen",
+                "texto": "mision",
+                "href": "/assets/images/bg-mision.png",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              }
+            ]
+          },
+          {
+            "titulo": "Misión",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Consolidar el Sistema Nacional de Propiedad Industrial, mediante la protección de los derechos, la difusión del conocimiento y el fomento de una visión equilibrada e integral de la Propiedad Industrial, con el fin de contribuir al desarrollo económico y social de Chile.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Valores Institucionales",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Calidad de Servicio: Los productos y servicios ofertados por INAPI incorporan, en el diseño y la evaluación, la perspectiva de satisfacción de usuarios y se adoptan medidas necesarias para la mejora continua.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Trabajo en equipo: Los(as) funcionarios(as) reconocen e impulsan la colaboración y el trabajo en equipo y los asume como atributos de excelencia en el desempeño.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Calidad de Vida: Los(as) funcionarios(as) se benefician de medidas que favorecen un mejor balance de la vida laboral y familiar, que es propiciado institucionalmente mediante la gestión por objetivos, medición de productos y orientación hacia la calidad.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Innovación: INAPI reconoce el potencial intelectual y creativo de sus funcionarios(as) y canaliza sus aportes y sugerencias de procesos y nuevos servicios, que contribuyen al desarrollo institucional.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Socialmente responsable: INAPI incorpora en todos sus procesos consideraciones de su impacto ambiental (consumo energético, reciclaje, medición de la huella de carbono), medidas de inclusión, y de pago oportuno a sus proveedores.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 5,
+    "nombreUi": "Buscador de noticias",
+    "url": "https://www.inapi.cl/buscador?indexCatalogue=inapi&searchQuery=noticias&wordsMode=0",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/buscador?indexCatalogue=inapi&searchQuery=noticias&wordsMode=0",
+        "sections": [
+          {
+            "titulo": "Buscador",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Encuentra aquí toda la información que necesitas sobre propiedad industrial.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Noticias",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Noticias, estilos del tooltip: background, color, padding, etc. */ } Sala de Prensa Noticias Aquí encuentras las noticias y novedades institucionales. Noticias, todas las noticias, donde podrás encontrar todas las noticias relacionadas con INAPI",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "https://www.inapi.cl/sala-de-prensa/noticias",
+                "href": "https://www.inapi.cl/sala-de-prensa/noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Todas las Noticias",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias",
+                "href": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Detalle Noticia",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "» Otras Noticias INAPI realizó su Cuenta Pública Participativa 2026, , 2026 Ver todas las noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "https://www.inapi.cl/sala-de-prensa/detalle-noticia",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI - Instituto Nacional de Propiedad Industrial",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "actores relevantes de la industria nacional. Ver todas las noticias Ver todas las noticias Plataforma de Datos Plataforma INFORMACIÓN TECNOLÓGICA DE PATENTES PROGRAMA",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "https://www.inapi.cl/home",
+                "href": "https://www.inapi.cl/home",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Columnas",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "completa el desarrollo para que este sea reproducible. Ver todas las noticias Ver",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "https://www.inapi.cl/sala-de-prensa/columnas",
+                "href": "https://www.inapi.cl/sala-de-prensa/columnas",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 6,
+    "nombreUi": "Solicitud Nueva (Marcas)",
+    "url": "https://www.inapi.cl/marcas/tramites/solicitud-nueva",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/marcas/tramites/solicitud-nueva",
+        "sections": [
+          {
+            "titulo": "Trámites",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Home",
+                "href": "/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Marcas",
+                "href": "/marcas",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Trámites",
+                "href": "/marcas/tramites",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Solicitud Nueva",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Para Informarse",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Para Informarse",
+                "href": "/marcas/para-informarse",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Marcas según su tipo Categoría de la Marca Tipo de Marca Tipo de Cobertura",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Marcas según su tipo",
+                "href": "/marcas/marcas-segun-su-tipo",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Categoría de la Marca",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Categoría de la Marca",
+                "href": "/marcas/marcas-segun-su-tipo/categoria-de-la-marca",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Tipo de Marca",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Tipo de Marca",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-marca",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Tipo de Cobertura",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Tipo de Cobertura",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-cobertura",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "imagen",
+                "texto": "Imagen de fondo",
+                "href": "/assets/images/1920.png",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Solicitud Nueva y Pago Electrónico",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Revisar y Pagar Solicitudes Guardadas",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkSavedApplications/Index",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Publicación en el Diario Oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Marca/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Pizarra de Pagos (pago, renovación y anotación)",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkSecondPayment/Index",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Presentación de Escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 7,
+    "nombreUi": "Sala de Prensa — Noticias",
+    "url": "https://www.inapi.cl/sala-de-prensa/noticias",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/sala-de-prensa/noticias",
+        "sections": [
+          {
+            "titulo": "Noticias",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Home",
+                "href": "/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Aquí encuentras las noticias y novedades institucionales.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Menú de webReader",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readid=rs&readclass=rs&url=https://www.inapi.cl/sala-de-prensa/noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "El documento reúne recomendaciones para promover lenguajes, imágenes y diseños inclusivos en el proceso de creación y registro de marcas.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Tras un Bootcamp intensivo realizado junto a ANID, la empresa de base científico-tecnológica accedió a una asesoría especializada con INAPI para estructurar su estrategia de propiedad intelectual y evaluar su protección a nivel global.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Durante septiembre y octubre, el Programa Desarrollo Productivo Sostenible (DPS) sostuvo reuniones con empresas de hidrógeno verde, litio y manufactura sustentable, consolidando una red directa de colaboración con actores relevantes de la industria nacional.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Ver todas las noticias",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "ver_todas_noticias",
+        "url": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias",
+        "sections": [
+          {
+            "titulo": "Noticias",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Home",
+                "href": "/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Noticias",
+                "href": "/sala-de-prensa/noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Todas las Noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "El documento reúne recomendaciones para promover lenguajes, imágenes y diseños inclusivos en el proceso de creación y registro de marcas.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Tras un Bootcamp intensivo realizado junto a ANID, la empresa de base científico-tecnológica accedió a una asesoría especializada con INAPI para estructurar su estrategia de propiedad intelectual y evaluar su protección a nivel global.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Durante septiembre y octubre, el Programa Desarrollo Productivo Sostenible (DPS) sostuvo reuniones con empresas de hidrógeno verde, litio y manufactura sustentable, consolidando una red directa de colaboración con actores relevantes de la industria nacional.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "SII e INAPI avanzan en agenda conjunta para potenciar la valoración de activos intangibles",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "El trabajo coordinado busca fortalecer las capacidades técnicas para valorar activos como marcas y patentes, y avanzar hacia nuevas alternativas que permitan a las empresas aprovechar el valor de su propiedad industrial.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Debaten en Concepción sobre el valor de la propiedad industrial y activos intangibles como herramientas de financiamiento empresarial",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "En un encuentro organizado por la Universidad San Sebastián e INAPI, representantes del sector público, financiero, productivo y académico analizaron mecanismos para facilitar el acceso a capital a firmas intensivas en conocimiento.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Academia INAPI abre postulaciones para su nuevo curso gratuito y asincrónico sobre Propiedad Industrial",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "El programa gratuito y en línea, busca acercar los conceptos fundamentales de la propiedad intelectual y destacar su rol estratégico en el emprendimiento y la innovación.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI y OMPI inician primer estudio en Chile sobre financiamiento respaldado en propiedad industrial",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "La iniciativa permitirá conocer el estado actual del ecosistema nacional, identificar oportunidades y barreras, y generar recomendaciones para avanzar en el uso de la propiedad industrial como respaldo para acceder a financiamiento.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Chile mantiene el puesto 51 en el Índice Mundial de Innovación y lidera América Latina por segundo año consecutivo",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "El país sube del lugar 43 al 41 en insumos de innovación, pero baja del 63 al 70 en resultados, según el ranking de la OMPI.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI promueve el apoyo a la innovación nacional con nueva plataforma digital del Programa de Asistencia a Inventores (PAI)",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Tras cuatro años de implementación, la iniciativa de la OMPI e INAPI fortalece su gestión operativa mediante una nueva normativa de administración e inscripción, sumada al lanzamiento de su portal oficial.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI impulsa nuevo ciclo de talleres prácticos sobre Propiedad Industrial dirigido a mujeres",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "La iniciativa busca promover el rol de la mujer en el ecosistema emprendedor y otorgarle capacidades para impulsar sus negocios, facilitando sus procesos de tramitación en marcas, dibujos y diseños industriales.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 8,
+    "nombreUi": "Noticia — Cuenta Pública Participativa 2026",
+    "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-realizo-su-cuenta-publica-participativa-2026-en-valparaiso-y-reforzo-compromiso-con-la-descentralizacion-de-la-propiedad-industrial",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-realizo-su-cuenta-publica-participativa-2026-en-valparaiso-y-reforzo-compromiso-con-la-descentralizacion-de-la-propiedad-industrial",
+        "sections": [
+          {
+            "titulo": "Noticia",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Home",
+                "href": "/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Detalle Noticia",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Menú de webReader",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readclass=contenido&url=https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-realizo-su-cuenta-publica-participativa-2026-en-valparaiso-y-reforzo-compromiso-con-la-descentralizacion-de-la-propiedad-industrial",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "INAPI realizó su Cuenta Pública Participativa 2026 en Valparaíso y reforzó compromiso con la descentralización de la propiedad industrial",
+            "items": [
+              {
+                "tipo": "imagen",
+                "texto": "Portada de las Directrices de Marcas 2026 publicadas por INAPI",
+                "href": "https://www.inapi.cl/images/default-source/2026/noticias/junio/portada.png?sfvrsn=1e7c35aa_3",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "imagen",
+                "texto": "(sin alt)",
+                "href": "https://www.inapi.cl/images/default-source/2026/noticias/junio/foto-2.png?sfvrsn=35053522_1",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "imagen",
+                "texto": "(sin alt)",
+                "href": "https://www.inapi.cl/images/default-source/2026/noticias/junio/foto-3.png?sfvrsn=f070c3ad_1",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "imagen",
+                "texto": "(sin alt)",
+                "href": "https://www.inapi.cl/images/default-source/2026/noticias/junio/foto-4.png?sfvrsn=74aaa180_1",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "imagen",
+                "texto": "(sin alt)",
+                "href": "https://www.inapi.cl/images/default-source/2026/noticias/junio/foto-5.png?sfvrsn=589cdc26_1",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Durante su exposición, Figueroa subrayó el rol estratégico de la institución: “la propiedad industrial dejó de ser solo un trámite administrativo para transformarse en una herramienta clave para proteger la capacidad de crear valor, impulsar la innovación y fortalecer la competitividad del país”.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "En materia de eficiencia operacional, el Director Nacional destacó importantes logros alcanzados durante 2025:",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Patentes: El tiempo promedio de tramitación alcanzó los 2,3 años.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Marcas: El 97% de las solicitudes fueron resueltas en menos de siete meses.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Juicios de oposición: Se logró una reducción histórica del rezago, pasando de un56% a un 3%.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "A nivel internacional, relevó la renovación de INAPI como Autoridad Internacional de Búsqueda y Examen PCT hasta 2038. Este hito consolida el posicionamiento técnico de Chile y permite continuar realizando exámenes de invenciones en español e inglés para usuarios de diversos países.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Respecto a los principales compromisos institucionales para 2026, se proyectaron cinco ejes clave:",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Modernización del sitio web institucional.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Incorporación de herramientas de inteligencia artificial en procesos de examen.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Implementación del Patent Law Treaty (PLT).",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Impulso a mecanismos de financiamiento basados en activos intangibles.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Inicio de la elaboración de una Estrategia Nacional de Propiedad Industrial.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "La jornada finalizó con la exposición de María José García, Subdirectora de Patentes de INAPI, sobre el valor de las patentes para la transferencia tecnológica, seguida de una invitación a la ciudadanía para aportar consultas y sugerencias mediante el formulario de participación asociado a la cuenta pública.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Volver",
+                "href": "/sala-de-prensa",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Otras Noticias",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-actualiza-guia-para-impulsar-la-creacion-de-marcas-comerciales-con-perspectiva-de-genero",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/startup-livematrix-biotech-obtiene-el-primer-lugar-en-la-septima-version-del-inapi-running",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-acerca-informacion-estrategica-de-patentes-a-empresas-regionales-a-traves-de-asesorias-tecnicas",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "SII e INAPI avanzan en agenda conjunta para potenciar la valoración de activos intangibles",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/sii-e-inapi-avanzan-en-agenda-conjunta-para-potenciar-la-valoracion-de-activos-intangibles",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Debaten en Concepción sobre el valor de la propiedad industrial y activos intangibles como herramientas de financiamiento empresarial",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/debaten-en-concepcion-sobre-el-valor-de-la-propiedad-industrial-y-activos-intangibles-como-herramientas-de-financiamiento-empresarial",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Ver todas las noticias",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 9,
+    "nombreUi": "Noticia — Cifra histórica de patentes nacionales",
+    "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/chile-alcanza-su-mayor-cifra-de-solicitudes-de-patentes-nacionales-en-mas-de-una-decada",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/chile-alcanza-su-mayor-cifra-de-solicitudes-de-patentes-nacionales-en-mas-de-una-decada",
+        "sections": [
+          {
+            "titulo": "Noticia",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "Home",
+                "href": "/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Detalle Noticia",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Menú de webReader",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readclass=contenido&url=https://www.inapi.cl/sala-de-prensa/detalle-noticia/chile-alcanza-su-mayor-cifra-de-solicitudes-de-patentes-nacionales-en-mas-de-una-decada",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Chile alcanza su mayor cifra de solicitudes de patentes nacionales en más de una década",
+            "items": [
+              {
+                "tipo": "imagen",
+                "texto": "Premio Europeo al Inventor 2026 — biofiltro chileno que combate la contaminación del aire",
+                "href": "https://www.inapi.cl/images/default-source/2026/noticias/junio/nota-22-6/foto-nota.png?sfvrsn=7d33f7a5_3",
+                "notaLc133": "Imagen o ícono de apoyo visual: no expone una versión anterior de un mismo texto o documento sin rotular."
+              },
+              {
+                "tipo": "texto",
+                "texto": "En el ámbito geográfico, por primera vez una ciudad fuera de la Región Metropolitana lidera el ranking comunal de presentaciones, logro que el director de INAPI calificó como “una señal alentadora” en el marco del programa de descentralización INAPI Más Cerca:",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "La Serena: 44 solicitudes.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Santiago: 39 solicitudes.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Las Condes: 26 solicitudes.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Concepción: 18 solicitudes.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Antofagasta: 16 solicitudes.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Respecto a las áreas tecnológicas, la actividad inventiva nacional evidencia una fuerte concentración hacia la salud y las ciencias aplicadas, superando en conjunto más del 60% de las solicitudes de residentes:",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Productos farmacéuticos: 24,64%",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Biotecnología: 15,76%",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Productos orgánicos elementales: 12,57%",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Química de materiales: 8,57%",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Ingeniería química: 8,19%",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Finalmente, el perfil de los solicitantes muestra que el dinamismo actual es eminentemente local. Las presentaciones de personas naturales (inventores individuales) registraron un alza del 101% respecto al año anterior, explicando la mayor parte del crecimiento, mientras que las solicitudes de no residentes aumentaron apenas un 5% (pasando de 1.063 a 1.120).",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Volver",
+                "href": "/sala-de-prensa",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "Otras Noticias",
+            "items": [
+              {
+                "tipo": "enlace",
+                "texto": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-actualiza-guia-para-impulsar-la-creacion-de-marcas-comerciales-con-perspectiva-de-genero",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/startup-livematrix-biotech-obtiene-el-primer-lugar-en-la-septima-version-del-inapi-running",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-acerca-informacion-estrategica-de-patentes-a-empresas-regionales-a-traves-de-asesorias-tecnicas",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "SII e INAPI avanzan en agenda conjunta para potenciar la valoración de activos intangibles",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/sii-e-inapi-avanzan-en-agenda-conjunta-para-potenciar-la-valoracion-de-activos-intangibles",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "Debaten en Concepción sobre el valor de la propiedad industrial y activos intangibles como herramientas de financiamiento empresarial",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/debaten-en-concepcion-sobre-el-valor-de-la-propiedad-industrial-y-activos-intangibles-como-herramientas-de-financiamiento-empresarial",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Ver todas las noticias",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "¿Quieres contactarnos?",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "botón",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 10,
+    "nombreUi": "Formulario Contacto SIAC",
+    "url": "https://tramites.inapi.cl/siac",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://tramites.inapi.cl/siac",
+        "sections": [
+          {
+            "titulo": "Sistema Integral de Atención Ciudadana (SIAC)",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Sistema Integral de Atención Ciudadana. (SIAC)",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Puede enviar consultas, felicitaciones, reclamos o sugerencias a través del formulario de contacto disponible a continuación:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              }
+            ]
+          },
+          {
+            "titulo": "Formulario",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Tipo de Atención:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Área de Atención:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "RUT:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Género:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Nombres:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Apellidos:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Correo Electrónico:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Repita Correo Electrónico:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Teléfono de contacto:",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Describa su solicitud (Máximo 7000 caracteres):",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "0 / 7000 caracteres",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Enviar",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Limpiar",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              }
+            ]
+          },
+          {
+            "titulo": "Modal de acceso (sin sesión)",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "¡Atención!",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Para hacer seguimiento a su consulta debe iniciar sesión.",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Iniciar Sesión",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo.",
+                "href": "/Account/Login"
+              },
+              {
+                "tipo": "botón",
+                "texto": "Continuar sin Iniciar Sesión",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              }
+            ]
+          },
+          {
+            "titulo": "Modales del sistema (ocultos hasta interacción)",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Su consulta ha sido recibida. Su número de atención es: . Se ha enviado un correo electrónico de confirmación a la casilla de correo indicada, gracias.",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "botón",
+                "texto": "OK",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Aceptar",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Cancelar",
+                "notaLc133": "Elemento del portal de trámites (formulario, modal o aviso operativo): no publica versiones anteriores del mismo contenido en paralelo."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "orden": 11,
+    "nombreUi": "Portal de Trámites (landing)",
+    "url": "https://tramites.inapi.cl/",
+    "vistas": [
+      {
+        "label": "principal",
+        "url": "https://tramites.inapi.cl/",
+        "sections": [
+          {
+            "titulo": "Portal de Trámites de Propiedad Industrial INAPI",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "En este portal puedes solicitar y hacer seguimiento de tus trámites de derechos de propiedad industrial (marcas, patentes y otros registros) de forma 100% en línea.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "¿Tienes dudas? Escríbenos a inapi@inapi.cl",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "inapi@inapi.cl",
+                "href": "mailto:inapi@inapi.cl",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "¿Ya tienes cuenta? Inicia sesión",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Ingresa con tu ClaveÚnica para acceder a tus trámites.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "ClaveÚnica",
+                "href": "/Account/ClaveUnicaRedirect",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Si el servicio de ClaveÚnica no está disponible, puedes entrar con tu Clave INAPI previamente registrada:",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón-enlace",
+                "texto": "Clave INAPI",
+                "href": "/Account/Login",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          },
+          {
+            "titulo": "¿Primera vez aquí? Crea tu cuenta",
+            "items": [
+              {
+                "tipo": "texto",
+                "texto": "Si nunca has ingresado al portal, crea tu perfil usando tu ClaveÚnica y completa tus datos básicos.",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "¿Aún no tienes ClaveÚnica? Solicítala en claveunica.gob.cl",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "enlace",
+                "texto": "claveunica.gob.cl",
+                "href": "https://claveunica.gob.cl/",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "×",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Información de la Tesorería General de la República (TGR)",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Informamos que, debido a mejoras en nuestra infraestructura de TI, hoy lunes 19 de enero, entre las 16:00 y las 17:00 horas, se llevará a cabo una mantención programada. Esta mantención podría generar intermitencia en nuestros sistemas",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              },
+              {
+                "tipo": "botón",
+                "texto": "OK",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Aceptar",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "botón",
+                "texto": "Cancelar",
+                "notaLc133": "Control interactivo (modal, envío, alternancia): no publica contenido archivado ni versiones anteriores."
+              },
+              {
+                "tipo": "texto",
+                "texto": "Contáctate con Nosotros",
+                "notaLc133": "No es una versión anterior del mismo contenido publicada en paralelo: es contenido vigente, navegación o elemento interactivo sin duplicado archivado en pantalla."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

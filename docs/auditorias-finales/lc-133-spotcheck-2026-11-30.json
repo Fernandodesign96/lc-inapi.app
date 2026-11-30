@@ -1,0 +1,5008 @@
+{
+  "criterio": "LC-1.3.3-01",
+  "ptdTareas": [
+    "518 sitio web",
+    "473 servicios digitales"
+  ],
+  "fecha": "2026-11-30",
+  "rows": [
+    {
+      "orden": 1,
+      "nombreUi": "Portada / inicio INAPI",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl_2026-09-30",
+      "url": "https://www.inapi.cl/",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-01-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/",
+            "title": "INAPI - Instituto Nacional de Propiedad Industrial",
+            "links": [
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Mercado de Origen",
+                "href": "/mercado-de-origen"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl/"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "BUSCADOR DE PATENTES",
+                "href": "https://buscadorpatentes.inapi.cl/"
+              },
+              {
+                "text": "Cómo registrar una patente",
+                "href": "/patentes/para-informarse?acordeon=13"
+              },
+              {
+                "text": "Ingresa tu solicitud",
+                "href": "https://tramites.inapi.cl/Account/Login?ReturnUrl=%2FPatent%2FPatentApplication%2FIndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "BUSCADOR DE marcas",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Cómo registrar una marca",
+                "href": "/marcas/para-informarse?acordeon=3"
+              },
+              {
+                "text": "Ingresa tu solicitud",
+                "href": "https://tramites.inapi.cl/Account/Login?ReturnUrl=%2FTrademark%2FTrademarkApplication%2FIndexTrademark"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "/notificaciones-diarias"
+              },
+              {
+                "text": "Preguntas frecuentes",
+                "href": "/preguntas-frecuentes/propiedad-industrial"
+              },
+              {
+                "text": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-actualiza-guia-para-impulsar-la-creacion-de-marcas-comerciales-con-perspectiva-de-genero"
+              },
+              {
+                "text": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/startup-livematrix-biotech-obtiene-el-primer-lugar-en-la-septima-version-del-inapi-running"
+              },
+              {
+                "text": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-acerca-informacion-estrategica-de-patentes-a-empresas-regionales-a-traves-de-asesorias-tecnicas"
+              },
+              {
+                "text": "Ver todas las noticias",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias"
+              },
+              {
+                "text": "Ver todas las noticias",
+                "href": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias"
+              },
+              {
+                "text": "Acceder",
+                "href": "https://dps.inapi.cl/"
+              },
+              {
+                "text": "Descargar guía de marcas",
+                "href": "/docs/default-source/2025-doc/home/guía-inapi_marcas-(1).pdf?sfvrsn=a12ca5b3_1"
+              },
+              {
+                "text": "Descargar guía de patentes",
+                "href": "/docs/default-source/2025-doc/home/guía-inapi_patentes-(1).pdf?sfvrsn=956e4_1"
+              },
+              {
+                "text": "Accede aquí",
+                "href": "https://sites.google.com/inapi.cl/pai2026/inicio"
+              },
+              {
+                "text": "Acceder",
+                "href": "/cuenta-publica-2026"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/protege-tu-idea/pirateria-y-falsificacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "arcas comerciales con perspectiva de género Miércoles 25 noviembre de 2026 El documento reúne recomendaciones para promover lenguajes, imáge",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "r lugar en la séptima versión del INAPI Running Lunes 23 noviembre de 2026 Tras un Bootcamp intensivo realizado junto a ANID, la empresa de",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "resas regionales a través de asesorías técnicas Lunes 23 noviembre de 2026 Durante septiembre y octubre, el Programa Desarrollo Productivo S",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "UÍAS PARA USUARIOS PROGRAMA DE ASISTENCIA A INVENTORES CUENTA PÚBLICA 2026 OBSERVANCIA Conoce y utiliza LAS HERRAMIENTAS DE PROTECCIÓN DE LA",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 2563
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    },
+    {
+      "orden": 2,
+      "nombreUi": "Marcas",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl-marcas_2026-08-25",
+      "url": "https://www.inapi.cl/marcas",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/marcas",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-02-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/marcas",
+            "title": "Marcas",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readclass=rs&url=https://www.inapi.cl/marcas"
+              },
+              {
+                "text": "Qué es una marca Una marca es todo signo susceptible de representación gráfica, capaz de distinguir en el mercado productos, servicios o establecimientos comerciales o industriales.",
+                "href": "/marcas/para-informarse?acordeon=1"
+              },
+              {
+                "text": "Ventajas de registrar una marca Los consumidores al momento de adquirir un producto o servicio, eligen una determinada marca debido a que tiene asociada una calidad y características determinadas.",
+                "href": "/marcas/para-informarse?acordeon=2"
+              },
+              {
+                "text": "Cómo registrar una marca El procedimiento para registrar una marca comercial en Chile comprende básicamente tres etapas: ingreso y examen de forma de la solicitud, trámite de la publicación del extracto en el Diario Oficial y examen de fondo de la solicitud.",
+                "href": "/marcas/para-informarse?acordeon=3"
+              },
+              {
+                "text": "Tasas nacionales Los pagos se dividen en dos etapas: al inicio de la solicitud 1 UTM por cada clase solicitada, al final del trámite 2 UTM por cada clase concedida, y adicional se debe pagar la publicación en el Diario Oficial.",
+                "href": "/marcas/para-informarse?acordeon=4"
+              },
+              {
+                "text": "Buscar en Base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones Diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Otros Buscadores",
+                "href": "/marcas/buscadores"
+              },
+              {
+                "text": "Categoría de Marca Revisa si es para tu negocio, una asociación, un sello o certificación (por ejemplo, de calidad, origen, etc.) o un eslogan publicitario.",
+                "href": "/marcas/marcas-segun-su-tipo/categoria-de-la-marca?acordeon=1"
+              },
+              {
+                "text": "Tipo de Marca Revisa si tu marca es una palabra, un logo, ambos combinados u otro formato especial.",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-marca"
+              },
+              {
+                "text": "Tipo de Cobertura Revisa si vas a proteger: Productos - Servicios - Productos y servicios.",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-cobertura"
+              },
+              {
+                "text": "Categoría de Marca Revisa si es para tu negocio, una asociación, un sello o certificación (por ejemplo, de calidad, origen, etc.) o un eslogan publicitario.",
+                "href": "/marcas/marcas-segun-su-tipo/categoria-de-la-marca?acordeon=1"
+              },
+              {
+                "text": "Tipo de Marca Revisa si tu marca es una palabra, un logo, ambos combinados u otro formato especial.",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-marca"
+              },
+              {
+                "text": "Tipo de Cobertura Revisa si vas a proteger: Productos - Servicios - Productos y servicios.",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-cobertura"
+              },
+              {
+                "text": "Solicitud Nueva",
+                "href": "/marcas/tramites/solicitud-nueva"
+              },
+              {
+                "text": "Renovación",
+                "href": "/marcas/tramites/renovacion"
+              },
+              {
+                "text": "Anotación",
+                "href": "/marcas/tramites/anotacion"
+              },
+              {
+                "text": "Títulos y Certificados",
+                "href": "/marcas/tramites/titulos-y-certificados"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 2337
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    },
+    {
+      "orden": 3,
+      "nombreUi": "Patentes",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl-patentes_2026-08-25",
+      "url": "https://www.inapi.cl/patentes",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/patentes",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-03-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/patentes",
+            "title": "Patentes",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readclass=rs&url=https://www.inapi.cl/patentes"
+              },
+              {
+                "text": "Qué es una Patente Las patentes, también conocidas con el nombre de patentes de invención, son el medio más generalizado que existe para proteger los derechos de los inventores.",
+                "href": "/patentes/para-informarse?acordeon=1"
+              },
+              {
+                "text": "Ventajas de Registrar una Patente Según acuerdos internacionales, las patentes se pueden obtener sobre cualquier invención sea un proceso o un producto en todos los ámbitos de la tecnología (p.ej. mecánica, eléctrica, biotecnología, farmacia o química).",
+                "href": "/patentes/para-informarse?acordeon=2"
+              },
+              {
+                "text": "Requisitos para obtener una patente Existen tres criterios fundamentales de patentabilidad. Estos son que el invento cuente con el elemento de la novedad; el segundo criterio establece que exista un elemento inventivo, y el tercero dice que puede ser aplicado el invento industrialmente.",
+                "href": "/patentes/para-informarse?acordeon=3"
+              },
+              {
+                "text": "Tasas nacionales Acceda al cuadro actualizado de valores, según el tipo de derecho.",
+                "href": "/patentes/para-informarse?acordeon=4"
+              },
+              {
+                "text": "BUSCADOR EN BASE DE DATOS",
+                "href": "https://buscadorpatentes.inapi.cl/"
+              },
+              {
+                "text": "NOTIFICACIONES DIARIAS",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Otros Buscadores",
+                "href": "/patentes/buscadores"
+              },
+              {
+                "text": "Invención Protege creaciones técnicas nuevas dándote el derecho exclusivo para explotarlas comercialmente o impedir que otros las usen.",
+                "href": "/patentes/tipos-de-patentes/invercion"
+              },
+              {
+                "text": "Modelos de Utilidad Protegen mejoras funcionales a productos u objetos ya existentes.",
+                "href": "/patentes/tipos-de-patentes/modelo-de-utilidad"
+              },
+              {
+                "text": "Diseños Protege la forma estética o el aspecto visual único de un producto que sirve de patrón para fabricar otras unidades.",
+                "href": "/patentes/tipos-de-patentes/disenos"
+              },
+              {
+                "text": "Esquemas de trazado o topografías de circuitos integrados Protegen la forma en que están organizados los componentes dentro de un circuito o chip electrónico.",
+                "href": "/patentes/tipos-de-patentes/esquema-de-trazados-o-topografias-de-circuitos-integrados"
+              },
+              {
+                "text": "Tramitación Patente",
+                "href": "/patentes/tramites/tramitacion-de-patentes"
+              },
+              {
+                "text": "Títulos y Certificados",
+                "href": "/patentes/tramites/titulos-y-certificados"
+              },
+              {
+                "text": "Recursos para Usuarios",
+                "href": "/patentes/tramites/recursos-para-usuarios"
+              },
+              {
+                "text": "Guías PPH",
+                "href": "#menu1"
+              },
+              {
+                "text": "Guías Global PPH",
+                "href": "#menu2"
+              },
+              {
+                "text": "Guías PAPV",
+                "href": "#menu3"
+              },
+              {
+                "text": "Guías PPH EPO-INAPI",
+                "href": "/docs/default-source/2023/patentes/guias-pph/guia_pph_epo_20231124-(1).pdf"
+              },
+              {
+                "text": "Guías INAPI - SIPO",
+                "href": "/docs/default-source/default-document-library/guia-pph-inapi-sipo.pdf"
+              },
+              {
+                "text": "Guías PPH INAPI - IMPI",
+                "href": "/docs/default-source/default-document-library/articles-9130_recurso_12949a424813b45a79ac8177b3ae09e02.pdf"
+              },
+              {
+                "text": "Guías PPH INAPI - INDECOPI",
+                "href": "/docs/default-source/default-document-library/articles-9132_recurso_15074359ad566477da0b5b071c194cda9.pdf"
+              },
+              {
+                "text": "Guías PPH INAPI - SIC",
+                "href": "/docs/default-source/default-document-library/articles-9134_recurso_1170ae93074964693ab30324197f50bd3.pdf"
+              },
+              {
+                "text": "Guía Global PPH en español",
+                "href": "https://www.inapi.cl/docs/default-source/default-document-library/pph_esp.pdf?sfvrsn=60feafba_0"
+              },
+              {
+                "text": "Guía Global PPH en inglés",
+                "href": "https://www.inapi.cl/docs/default-source/default-document-library/pph_ing.pdf?sfvrsn=212d8920_0"
+              },
+              {
+                "text": "Guías PAPV",
+                "href": "/docs/default-source/2023/patentes/guias-pph/guia_procedimiento_acelerado_de_patentes_verdes_inapi_20230320.pdf?sfvrsn=938d432d_2"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 2606
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    },
+    {
+      "orden": 4,
+      "nombreUi": "Acerca de INAPI",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl-acerca-de-inapi_2026-08-25",
+      "url": "https://www.inapi.cl/acerca-de/inapi",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/acerca-de/inapi",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-04-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/acerca-de/inapi",
+            "title": "INAPI",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "INAPI",
+                "href": "/acerca-de/inapi"
+              },
+              {
+                "text": "Funciones",
+                "href": "/acerca-de/inapi/funciones"
+              },
+              {
+                "text": "Objetivos",
+                "href": "/acerca-de/inapi/objetivos"
+              },
+              {
+                "text": "Director nacional",
+                "href": "/acerca-de/inapi/director-nacional"
+              },
+              {
+                "text": "Organigrama",
+                "href": "/acerca-de/inapi/organigrama"
+              },
+              {
+                "text": "Indicadores",
+                "href": "/acerca-de/indicadores"
+              },
+              {
+                "text": "Balances",
+                "href": "/acerca-de/balances"
+              },
+              {
+                "text": "Compromisos de Calidad",
+                "href": "/acerca-de/compromisos-de-calidad"
+              },
+              {
+                "text": "Trabaje con nosotros",
+                "href": "/acerca-de/trabaje-con-nosotros"
+              },
+              {
+                "text": "INAPI socialmente responsable",
+                "href": "/acerca-de/inapi-socialmente-responsable"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 3295
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    },
+    {
+      "orden": 5,
+      "nombreUi": "Buscador de noticias",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl-buscador-noticias_2026-08-25",
+      "url": "https://www.inapi.cl/buscador?indexCatalogue=inapi&searchQuery=noticias&wordsMode=0",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/buscador?indexCatalogue=inapi&searchQuery=noticias&wordsMode=0",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-05-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/buscador?indexCatalogue=inapi&searchQuery=noticias&wordsMode=0",
+            "title": "Buscador",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Noticias",
+                "href": "https://www.inapi.cl/sala-de-prensa/noticias"
+              },
+              {
+                "text": "https://www.inapi.cl/sala-de-prensa/noticias",
+                "href": "https://www.inapi.cl/sala-de-prensa/noticias"
+              },
+              {
+                "text": "Todas las Noticias",
+                "href": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias"
+              },
+              {
+                "text": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias",
+                "href": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias"
+              },
+              {
+                "text": "Detalle Noticia",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia"
+              },
+              {
+                "text": "https://www.inapi.cl/sala-de-prensa/detalle-noticia",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia"
+              },
+              {
+                "text": "INAPI - Instituto Nacional de Propiedad Industrial",
+                "href": "https://www.inapi.cl/home"
+              },
+              {
+                "text": "https://www.inapi.cl/home",
+                "href": "https://www.inapi.cl/home"
+              },
+              {
+                "text": "Columnas",
+                "href": "https://www.inapi.cl/sala-de-prensa/columnas"
+              },
+              {
+                "text": "https://www.inapi.cl/sala-de-prensa/columnas",
+                "href": "https://www.inapi.cl/sala-de-prensa/columnas"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 1259
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    },
+    {
+      "orden": 6,
+      "nombreUi": "Solicitud Nueva (Marcas)",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl-marcas-tramites-solicitud-nueva_2026-08-25",
+      "url": "https://www.inapi.cl/marcas/tramites/solicitud-nueva",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/marcas/tramites/solicitud-nueva",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-06-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/marcas/tramites/solicitud-nueva",
+            "title": "Solicitud Nueva",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/marcas/tramites"
+              },
+              {
+                "text": "Para Informarse",
+                "href": "/marcas/para-informarse"
+              },
+              {
+                "text": "Marcas según su tipo",
+                "href": "/marcas/marcas-segun-su-tipo"
+              },
+              {
+                "text": "Categoría de la Marca",
+                "href": "/marcas/marcas-segun-su-tipo/categoria-de-la-marca"
+              },
+              {
+                "text": "Tipo de Marca",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-marca"
+              },
+              {
+                "text": "Tipo de Cobertura",
+                "href": "/marcas/marcas-segun-su-tipo/tipo-de-cobertura"
+              },
+              {
+                "text": "Buscadores",
+                "href": "/marcas/buscadores"
+              },
+              {
+                "text": "Trámites",
+                "href": "/marcas/tramites"
+              },
+              {
+                "text": "Solicitud Nueva",
+                "href": "/marcas/tramites/solicitud-nueva"
+              },
+              {
+                "text": "Renovación",
+                "href": "/marcas/tramites/renovacion"
+              },
+              {
+                "text": "Anotación",
+                "href": "/marcas/tramites/anotacion"
+              },
+              {
+                "text": "Títulos y Certificados",
+                "href": "/marcas/tramites/titulos-y-certificados"
+              },
+              {
+                "text": "Recursos para Usuarios",
+                "href": "/marcas/tramites/recursos-para-usuarios"
+              },
+              {
+                "text": "Formularios Descargables",
+                "href": "/marcas/tramites/formularios-descargables"
+              },
+              {
+                "text": "Directrices",
+                "href": "/marcas/directrices"
+              },
+              {
+                "text": "Solicitud Nueva y Pago Electrónico",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Revisar y Pagar Solicitudes Guardadas",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkSavedApplications/Index"
+              },
+              {
+                "text": "Publicación en el Diario Oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Marca/"
+              },
+              {
+                "text": "Pizarra de Pagos (pago, renovación y anotación)",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkSecondPayment/Index"
+              },
+              {
+                "text": "Presentación de Escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 1232
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    },
+    {
+      "orden": 7,
+      "nombreUi": "Sala de Prensa — Noticias",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl-sala-de-prensa-noticias_2026-10-21",
+      "url": "https://www.inapi.cl/sala-de-prensa/noticias",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/sala-de-prensa/noticias",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-07-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/sala-de-prensa/noticias",
+            "title": "Noticias",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Noticias",
+                "href": "/sala-de-prensa/noticias"
+              },
+              {
+                "text": "Columnas",
+                "href": "/sala-de-prensa/columnas"
+              },
+              {
+                "text": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readid=rs&readclass=rs&url=https://www.inapi.cl/sala-de-prensa/noticias"
+              },
+              {
+                "text": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-actualiza-guia-para-impulsar-la-creacion-de-marcas-comerciales-con-perspectiva-de-genero"
+              },
+              {
+                "text": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/startup-livematrix-biotech-obtiene-el-primer-lugar-en-la-septima-version-del-inapi-running"
+              },
+              {
+                "text": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-acerca-informacion-estrategica-de-patentes-a-empresas-regionales-a-traves-de-asesorias-tecnicas"
+              },
+              {
+                "text": "Ver todas las noticias",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "arcas comerciales con perspectiva de género Miércoles 25 noviembre de 2026 El documento reúne recomendaciones para promover lenguajes, imáge",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "r lugar en la séptima versión del INAPI Running Lunes 23 noviembre de 2026 Tras un Bootcamp intensivo realizado junto a ANID, la empresa de",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "resas regionales a través de asesorías técnicas Lunes 23 noviembre de 2026 Durante septiembre y octubre, el Programa Desarrollo Productivo S",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 1990
+          }
+        },
+        {
+          "label": "ver_todas_noticias",
+          "url": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-07-ver-todas.png",
+          "extract": {
+            "url": "https://www.inapi.cl/sala-de-prensa/noticias/todas-las-noticias",
+            "title": "Todas las Noticias",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Noticias",
+                "href": "/sala-de-prensa/noticias"
+              },
+              {
+                "text": "Noticias",
+                "href": "/sala-de-prensa/noticias"
+              },
+              {
+                "text": "Columnas",
+                "href": "/sala-de-prensa/columnas"
+              },
+              {
+                "text": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-actualiza-guia-para-impulsar-la-creacion-de-marcas-comerciales-con-perspectiva-de-genero"
+              },
+              {
+                "text": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/startup-livematrix-biotech-obtiene-el-primer-lugar-en-la-septima-version-del-inapi-running"
+              },
+              {
+                "text": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-acerca-informacion-estrategica-de-patentes-a-empresas-regionales-a-traves-de-asesorias-tecnicas"
+              },
+              {
+                "text": "SII e INAPI avanzan en agenda conjunta para potenciar la valoración de activos intangibles",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/sii-e-inapi-avanzan-en-agenda-conjunta-para-potenciar-la-valoracion-de-activos-intangibles"
+              },
+              {
+                "text": "Debaten en Concepción sobre el valor de la propiedad industrial y activos intangibles como herramientas de financiamiento empresarial",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/debaten-en-concepcion-sobre-el-valor-de-la-propiedad-industrial-y-activos-intangibles-como-herramientas-de-financiamiento-empresarial"
+              },
+              {
+                "text": "Academia INAPI abre postulaciones para su nuevo curso gratuito y asincrónico sobre Propiedad Industrial",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/academia-inapi-abre-postulaciones-para-su-nuevo-curso-gratuito-y-asincronico-sobre-propiedad-industrial"
+              },
+              {
+                "text": "INAPI y OMPI inician primer estudio en Chile sobre financiamiento respaldado en propiedad industrial",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-y-ompi-inician-primer-estudio-en-chile-sobre-financiamiento-respaldado-enpropiedad-industrial"
+              },
+              {
+                "text": "Chile mantiene el puesto 51 en el Índice Mundial de Innovación y lidera América Latina por segundo año consecutivo",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/chile-mantiene-el-puesto-51-en-el-indice-mundial-de-innovacion-y-lidera-america-latina-por-segundo-ano-consecutivo"
+              },
+              {
+                "text": "INAPI promueve el apoyo a la innovación nacional con nueva plataforma digital del Programa de Asistencia a Inventores (PAI)",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-promueve-el-apoyo-a-la-innovacion-nacional-con-nueva-plataforma-digital-del-programa-de-asistencia-a-inventores-(pai)"
+              },
+              {
+                "text": "INAPI impulsa nuevo ciclo de talleres prácticos sobre Propiedad Industrial dirigido a mujeres",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-impulsa-nuevo-ciclo-de-talleres-prcaticos-sobre-propiedad-industrial-dirigido-a-mujeres"
+              },
+              {
+                "text": "1 (current)",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/1"
+              },
+              {
+                "text": "2",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/2"
+              },
+              {
+                "text": "3",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/3"
+              },
+              {
+                "text": "4",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/4"
+              },
+              {
+                "text": "5",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/5"
+              },
+              {
+                "text": "6",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/6"
+              },
+              {
+                "text": "7",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/7"
+              },
+              {
+                "text": "8",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/8"
+              },
+              {
+                "text": "9",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/9"
+              },
+              {
+                "text": "10",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/10"
+              },
+              {
+                "text": "»",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias/11"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "CIAS TODAS LAS NOTICIAS NOTICIAS COLUMNAS TODAS LAS NOTICIAS nov. 25, 2026 INAPI actualiza guía para impulsar la creación de marcas comercia",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "s inclusivos en el proceso de creación y registro de marcas. nov. 23, 2026 Startup LiveMatrix Biotech obtiene el primer lugar en la séptima",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "ropiedad intelectual y evaluar su protección a nivel global. nov. 23, 2026 INAPI acerca información estratégica de patentes a empresas regio",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "olaboración con actores relevantes de la industria nacional. oct. 28, 2026 SII e INAPI avanzan en agenda conjunta para potenciar la valoraci",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "las empresas aprovechar el valor de su propiedad industrial. oct. 27, 2026 Debaten en Concepción sobre el valor de la propiedad industrial y",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "tar el acceso a capital a firmas intensivas en conocimiento. oct. 20, 2026 Academia INAPI abre postulaciones para su nuevo curso gratuito y",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "car su rol estratégico en el emprendimiento y la innovación. oct. 14, 2026 INAPI y OMPI inician primer estudio en Chile sobre financiamiento",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "edad industrial como respaldo para acceder a financiamiento. sep. 29, 2026 Chile mantiene el puesto 51 en el Índice Mundial de Innovación y",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "aja del 63 al 70 en resultados, según el ranking de la OMPI. sep. 25, 2026 INAPI promueve el apoyo a la innovación nacional con nueva plataf",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "n e inscripción, sumada al lanzamiento de su portal oficial. sep. 25, 2026 INAPI impulsa nuevo ciclo de talleres prácticos sobre Propiedad I",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 4190
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    },
+    {
+      "orden": 8,
+      "nombreUi": "Noticia — Cuenta Pública Participativa 2026",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl-noticia-cuenta-publica-2026_2026-08-25",
+      "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-realizo-su-cuenta-publica-participativa-2026-en-valparaiso-y-reforzo-compromiso-con-la-descentralizacion-de-la-propiedad-industrial",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-realizo-su-cuenta-publica-participativa-2026-en-valparaiso-y-reforzo-compromiso-con-la-descentralizacion-de-la-propiedad-industrial",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-08-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-realizo-su-cuenta-publica-participativa-2026-en-valparaiso-y-reforzo-compromiso-con-la-descentralizacion-de-la-propiedad-industrial",
+            "title": "INAPI realizó su Cuenta Pública Participativa 2026 en Valparaíso y reforzó compromiso con la descentralización de la propiedad industrial",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readclass=contenido&url=https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-realizo-su-cuenta-publica-participativa-2026-en-valparaiso-y-reforzo-compromiso-con-la-descentralizacion-de-la-propiedad-industrial"
+              },
+              {
+                "text": "Volver",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-actualiza-guia-para-impulsar-la-creacion-de-marcas-comerciales-con-perspectiva-de-genero"
+              },
+              {
+                "text": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/startup-livematrix-biotech-obtiene-el-primer-lugar-en-la-septima-version-del-inapi-running"
+              },
+              {
+                "text": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-acerca-informacion-estrategica-de-patentes-a-empresas-regionales-a-traves-de-asesorias-tecnicas"
+              },
+              {
+                "text": "SII e INAPI avanzan en agenda conjunta para potenciar la valoración de activos intangibles",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/sii-e-inapi-avanzan-en-agenda-conjunta-para-potenciar-la-valoracion-de-activos-intangibles"
+              },
+              {
+                "text": "Debaten en Concepción sobre el valor de la propiedad industrial y activos intangibles como herramientas de financiamiento empresarial",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/debaten-en-concepcion-sobre-el-valor-de-la-propiedad-industrial-y-activos-intangibles-como-herramientas-de-financiamiento-empresarial"
+              },
+              {
+                "text": "Ver todas las noticias",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "DETALLE NOTICIA HOME SALA DE PRENSA DETALLE NOTICIA Escuchar jun. 21, 2026 INAPI realizó su Cuenta Pública Participativa 2026 en Valparaíso",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "Escuchar jun. 21, 2026 INAPI realizó su Cuenta Pública Participativa 2026 en Valparaíso y reforzó compromiso con la descentralización de la",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "Propiedad Industrial (INAPI) realizó su Cuenta Pública Participativa 2026, encabezada por su Director Nacional, Esteban Figueroa Nagel. La",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2025,
+                "excerpt": "el emprendimiento y el sector productivo para abordar los avances de 2025 y los desafíos proyectados para el desarrollo económico y tecnoló",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2025,
+                "excerpt": "l, el Director Nacional destacó importantes logros alcanzados durante 2025: Patentes: El tiempo promedio de tramitación alcanzó los 2,3 años",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2038,
+                "excerpt": "de INAPI como Autoridad Internacional de Búsqueda y Examen PCT hasta 2038. Este hito consolida el posicionamiento técnico de Chile y permit",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "e Chile”. Respecto a los principales compromisos institucionales para 2026, se proyectaron cinco ejes clave: Modernización del sitio web ins",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "la creación de marcas comerciales con perspectiva de género nov. 25, 2026 Startup LiveMatrix Biotech obtiene el primer lugar en la séptima",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "iene el primer lugar en la séptima versión del INAPI Running nov. 23, 2026 INAPI acerca información estratégica de patentes a empresas regio",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "atentes a empresas regionales a través de asesorías técnicas nov. 23, 2026 SII e INAPI avanzan en agenda conjunta para potenciar la valoraci",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "conjunta para potenciar la valoración de activos intangibles oct. 28, 2026 Debaten en Concepción sobre el valor de la propiedad industrial y",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "intangibles como herramientas de financiamiento empresarial oct. 27, 2026 VER TODAS LAS NOTICIAS ¿Quieres contactarnos? Dónde estamos Insti",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 4495
+          }
+        }
+      ],
+      "heuristicVerdict": "revisar",
+      "heuristicNotes": [
+        "Texto con año antiguo sin rótulo cercano: 2025: …el emprendimiento y el sector productivo para abor… | 2025: …l, el Director Nacional destacó importantes logros…",
+        "Hay años antiguos en pantalla; clasificar manualmente (noticia vs archivo)."
+      ]
+    },
+    {
+      "orden": 9,
+      "nombreUi": "Noticia — Cifra histórica de patentes nacionales",
+      "tipoPagina": "sitioweb",
+      "auditId": "www-inapi-cl-noticia-cifra-patentes-nacionales_2026-08-25",
+      "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/chile-alcanza-su-mayor-cifra-de-solicitudes-de-patentes-nacionales-en-mas-de-una-decada",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/chile-alcanza-su-mayor-cifra-de-solicitudes-de-patentes-nacionales-en-mas-de-una-decada",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-09-principal.png",
+          "extract": {
+            "url": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/chile-alcanza-su-mayor-cifra-de-solicitudes-de-patentes-nacionales-en-mas-de-una-decada",
+            "title": "Chile alcanza su mayor cifra de solicitudes de patentes nacionales en más de una década",
+            "links": [
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Estadísticas",
+                "href": "/centro-de-documentacion/estadisticas"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Dominio Público",
+                "href": "/dominio-publico"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Centro de Documentación",
+                "href": "/centro-de-documentacion"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Observancia",
+                "href": "/protege-tu-idea"
+              },
+              {
+                "text": "Preguntas Frecuentes",
+                "href": "/preguntas-frecuentes"
+              },
+              {
+                "text": "Datos Abiertos",
+                "href": "/datos-abiertos"
+              },
+              {
+                "text": "Gasto Presupuestario",
+                "href": "/gasto-presupuestario"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "A+",
+                "href": "#"
+              },
+              {
+                "text": "A-",
+                "href": "#"
+              },
+              {
+                "text": "ACCESOS",
+                "href": "https://tramites.inapi.cl"
+              },
+              {
+                "text": "Nosotros",
+                "href": "/acerca-de"
+              },
+              {
+                "text": "Conoce más",
+                "href": "/propiedad-intelectual-e-industrial"
+              },
+              {
+                "text": "Marcas",
+                "href": "/marcas"
+              },
+              {
+                "text": "Patentes",
+                "href": "/patentes"
+              },
+              {
+                "text": "PCT",
+                "href": "/pct"
+              },
+              {
+                "text": "Sistema de Madrid",
+                "href": "/sistema-de-madrid"
+              },
+              {
+                "text": "Sello de Origen",
+                "href": "/sello-de-origen"
+              },
+              {
+                "text": "Aprende",
+                "href": "/aprende-de-propiedad-industrial"
+              },
+              {
+                "text": "Conecta",
+                "href": "/conecta"
+              },
+              {
+                "text": "Trámites",
+                "href": "/tramites"
+              },
+              {
+                "text": "INAPI Media",
+                "href": "/inapi-media"
+              },
+              {
+                "text": "Usuario Frecuente",
+                "href": "https://ion.inapi.cl/"
+              },
+              {
+                "text": "Registro",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "LINK EXTERNO",
+                "href": "#"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Renovación en línea",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Clasificador de productos y servicios",
+                "href": "https://tramites.inapi.cl/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Buscar en base de datos",
+                "href": "https://buscadorpatentes.inapi.cl"
+              },
+              {
+                "text": "Notificaciones diarias",
+                "href": "https://tramites.inapi.cl/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Solicitud y pago en línea",
+                "href": "https://tramites.inapi.cl/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Presentación de escritos",
+                "href": "https://tramites.inapi.cl/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Sala de Prensa",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "Escuchar",
+                "href": "//app-na.readspeaker.com/cgi-bin/rsent?customerid=10445&lang=es_co&readclass=contenido&url=https://www.inapi.cl/sala-de-prensa/detalle-noticia/chile-alcanza-su-mayor-cifra-de-solicitudes-de-patentes-nacionales-en-mas-de-una-decada"
+              },
+              {
+                "text": "Volver",
+                "href": "/sala-de-prensa"
+              },
+              {
+                "text": "INAPI actualiza guía para impulsar la creación de marcas comerciales con perspectiva de género",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-actualiza-guia-para-impulsar-la-creacion-de-marcas-comerciales-con-perspectiva-de-genero"
+              },
+              {
+                "text": "Startup LiveMatrix Biotech obtiene el primer lugar en la séptima versión del INAPI Running",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/startup-livematrix-biotech-obtiene-el-primer-lugar-en-la-septima-version-del-inapi-running"
+              },
+              {
+                "text": "INAPI acerca información estratégica de patentes a empresas regionales a través de asesorías técnicas",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/inapi-acerca-informacion-estrategica-de-patentes-a-empresas-regionales-a-traves-de-asesorias-tecnicas"
+              },
+              {
+                "text": "SII e INAPI avanzan en agenda conjunta para potenciar la valoración de activos intangibles",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/sii-e-inapi-avanzan-en-agenda-conjunta-para-potenciar-la-valoracion-de-activos-intangibles"
+              },
+              {
+                "text": "Debaten en Concepción sobre el valor de la propiedad industrial y activos intangibles como herramientas de financiamiento empresarial",
+                "href": "https://www.inapi.cl/sala-de-prensa/detalle-noticia/debaten-en-concepcion-sobre-el-valor-de-la-propiedad-industrial-y-activos-intangibles-como-herramientas-de-financiamiento-empresarial"
+              },
+              {
+                "text": "Ver todas las noticias",
+                "href": "/sala-de-prensa/noticias/todas-las-noticias"
+              },
+              {
+                "text": "Contacto",
+                "href": "/contacto"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "/polItica-de-privacidad"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "DETALLE NOTICIA HOME SALA DE PRENSA DETALLE NOTICIA Escuchar jun. 21, 2026 Chile alcanza su mayor cifra de solicitudes de patentes nacionale",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2017,
+                "excerpt": "olicitudes de patentes de invención, la cifra más alta desde al menos 2017. La Serena lidera el ranking comunal por primera vez, por encima",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "16 solicitudes de patentes de invención durante el primer semestre de 2026 (sumando residentes y no residentes). De ese total, 296 correspon",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2025,
+                "excerpt": "e supera en un 63% el récord previo registrado en el mismo periodo de 2025 (181 solicitudes) y deja muy atrás el promedio de entre 119 y 152",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2017,
+                "excerpt": "l promedio de entre 119 y 152 presentaciones anuales observadas entre 2017 y 2024. Para Esteban Figueroa, director nacional de INAPI, este a",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2024,
+                "excerpt": "dio de entre 119 y 152 presentaciones anuales observadas entre 2017 y 2024. Para Esteban Figueroa, director nacional de INAPI, este aumento",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "la creación de marcas comerciales con perspectiva de género nov. 25, 2026 Startup LiveMatrix Biotech obtiene el primer lugar en la séptima",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "iene el primer lugar en la séptima versión del INAPI Running nov. 23, 2026 INAPI acerca información estratégica de patentes a empresas regio",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "atentes a empresas regionales a través de asesorías técnicas nov. 23, 2026 SII e INAPI avanzan en agenda conjunta para potenciar la valoraci",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "conjunta para potenciar la valoración de activos intangibles oct. 28, 2026 Debaten en Concepción sobre el valor de la propiedad industrial y",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "intangibles como herramientas de financiamiento empresarial oct. 27, 2026 VER TODAS LAS NOTICIAS ¿Quieres contactarnos? Dónde estamos Insti",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 4213
+          }
+        }
+      ],
+      "heuristicVerdict": "revisar",
+      "heuristicNotes": [
+        "Texto con año antiguo sin rótulo cercano: 2017: …olicitudes de patentes de invención, la cifra más … | 2025: …e supera en un 63% el récord previo registrado en … | 2017: …l promedio de entre 119 y 152 presentaciones anual…",
+        "Hay años antiguos en pantalla; clasificar manualmente (noticia vs archivo)."
+      ]
+    },
+    {
+      "orden": 10,
+      "nombreUi": "Formulario Contacto SIAC",
+      "tipoPagina": "tramites",
+      "auditId": "tramites-inapi-cl-siac_2026-08-25",
+      "url": "https://tramites.inapi.cl/siac",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://tramites.inapi.cl/siac",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-10-principal.png",
+          "extract": {
+            "url": "https://tramites.inapi.cl/siac",
+            "title": "Formulario de contacto SIAC INAPI — Portal de Trámites: Marcas, Patentes y más",
+            "links": [
+              {
+                "text": "Marcas",
+                "href": "#"
+              },
+              {
+                "text": "Mi INAPI",
+                "href": "#"
+              },
+              {
+                "text": "Notificaciones electrónicas marcas",
+                "href": "/Notificaciones"
+              },
+              {
+                "text": "Solicitudes guardadas de marcas",
+                "href": "/Trademark/TrademarkSavedApplications"
+              },
+              {
+                "text": "Anotaciones guardadas marcas",
+                "href": "/Trademark/TrademarkAnnotation"
+              },
+              {
+                "text": "Escritos guardados de marcas",
+                "href": "/Trademark/TrademarkSavedUserDocuments"
+              },
+              {
+                "text": "Tramitación",
+                "href": "#"
+              },
+              {
+                "text": "Solicitar marca",
+                "href": "/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Solicitar marca sistema de madrid",
+                "href": "/Home/RedirectToMadridWebsite"
+              },
+              {
+                "text": "Solicitar renovaciones",
+                "href": "/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Solicitar IG/DO nuevo",
+                "href": "/Trademark/TrademarkIGDO"
+              },
+              {
+                "text": "Solicitar anotación de marcas",
+                "href": "/Trademark/TrademarkAnnotation/FindAnnotation"
+              },
+              {
+                "text": "Presentar escritos de marcas",
+                "href": "/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Presentar demanda de oposición",
+                "href": "/Trademark/TrademarkOpposition"
+              },
+              {
+                "text": "Custodia de poderes y personerías",
+                "href": "/PowerOfAttorney"
+              },
+              {
+                "text": "Pagos",
+                "href": "#"
+              },
+              {
+                "text": "Pagar tasa de concesión final marcas",
+                "href": "/Trademark/TrademarkSecondPayment"
+              },
+              {
+                "text": "Pagar publicación en diario oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Marca/"
+              },
+              {
+                "text": "Otros pagos en línea marcas",
+                "href": "/Trademark/TrademarkPaymentCoupon"
+              },
+              {
+                "text": "Comprobantes para pago marcas",
+                "href": "/TgrPaymentCoupon/TrademarkTgrCoupon"
+              },
+              {
+                "text": "Servicios",
+                "href": "#"
+              },
+              {
+                "text": "Estados diarios de marcas",
+                "href": "/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Gaceta de marcas",
+                "href": "/GacetaMarcas"
+              },
+              {
+                "text": "Buscador marcas",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Expedientes digitales marcas",
+                "href": "/Trademark/TrademarkFile"
+              },
+              {
+                "text": "Consulta de marca, registro y dominio",
+                "href": "https://www.registrodeempresasysociedades.cl/MarcaDominio.aspx"
+              },
+              {
+                "text": "Datos abiertos marcas",
+                "href": "/OpenData/TrademarkOpenData"
+              },
+              {
+                "text": "Libro de registro de marcas",
+                "href": "/Trademark/TrademarkRegistrationBook"
+              },
+              {
+                "text": "Certificados de marcas",
+                "href": "/Trademark/TrademarkCertificate"
+              },
+              {
+                "text": "Clasificador productos y servicios",
+                "href": "/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Verificar certificados marcas",
+                "href": "/TitleAndCertificateValidator/TrademarkValidator"
+              },
+              {
+                "text": "Descargar formularios (PDF)",
+                "href": "/Trademark/TrademarkFormsForPrinting"
+              },
+              {
+                "text": "Patentes",
+                "href": "#"
+              },
+              {
+                "text": "Mi INAPI",
+                "href": "#"
+              },
+              {
+                "text": "Notificaciones electrónicas patentes",
+                "href": "/NotificacionesPatentes"
+              },
+              {
+                "text": "Solicitudes guardadas de patentes",
+                "href": "/Patent/PatentSavedApplications"
+              },
+              {
+                "text": "Anotaciones guardadas patentes",
+                "href": "/Patent/PatentAnnotation"
+              },
+              {
+                "text": "Escritos guardados de patentes",
+                "href": "/Patent/PatentSavedUserDocuments"
+              },
+              {
+                "text": "Tramitación",
+                "href": "#"
+              },
+              {
+                "text": "Solicitar patente o modelo de utilidad",
+                "href": "/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Solicitar diseño o dibujo industrial",
+                "href": "/Patent/PatentApplication/IndexDesignOrIndustrialDrawing"
+              },
+              {
+                "text": "Solicitar anotación de patentes",
+                "href": "/Patent/PatentAnnotation/FindAnnotation"
+              },
+              {
+                "text": "Presentar escritos de patentes",
+                "href": "/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Custodia de poderes y personerías",
+                "href": "/PowerOfAttorney"
+              },
+              {
+                "text": "Pagos",
+                "href": "#"
+              },
+              {
+                "text": "Pagar tasa de presentación patentes",
+                "href": "/Patent/PatentFeePayment"
+              },
+              {
+                "text": "Pagar arancel pericial",
+                "href": "/Patent/PatentPaymentExternalExaminer"
+              },
+              {
+                "text": "Pagar derechos finales",
+                "href": "/Patent/PatentPaymentFinalRights"
+              },
+              {
+                "text": "Pagar tasas PCT fase internacional",
+                "href": "/Patent/PatentPaymentPCT"
+              },
+              {
+                "text": "Pagar publicación en el diario oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Patente/"
+              },
+              {
+                "text": "Otros pagos en línea patentes",
+                "href": "/Patent/PatentPaymentCoupon"
+              },
+              {
+                "text": "Comprobantes para pago patentes",
+                "href": "/TgrPaymentCoupon/PatentTgrCoupon"
+              },
+              {
+                "text": "Servicios",
+                "href": "#"
+              },
+              {
+                "text": "Estados diarios patentes",
+                "href": "/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Buscador patentes",
+                "href": "/Home/RedirectToPatentFinderWebsite"
+              },
+              {
+                "text": "Libro de registro de patentes",
+                "href": "/Patent/PatentRegistrationBook"
+              },
+              {
+                "text": "Datos abiertos patentes",
+                "href": "/OpenData/PatentOpenData"
+              },
+              {
+                "text": "Títulos y certificados patentes",
+                "href": "/Patent/PatentCertificate"
+              },
+              {
+                "text": "Verificar certificados patentes",
+                "href": "/TitleAndCertificateValidator/PatentValidator"
+              },
+              {
+                "text": "Descargar formularios (PDF)",
+                "href": "/Patent/PatentFormsForPrinting"
+              },
+              {
+                "text": "Documentación mínima PCT",
+                "href": "/Patent/AuthorityFilePCT"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Iniciar Sesión",
+                "href": "/"
+              },
+              {
+                "text": "Marcas",
+                "href": "#"
+              },
+              {
+                "text": "Patentes",
+                "href": "#"
+              },
+              {
+                "text": "Mi INAPI",
+                "href": "#"
+              },
+              {
+                "text": "Notificaciones electrónicas marcas",
+                "href": "/Notificaciones"
+              },
+              {
+                "text": "Solicitudes guardadas de marcas",
+                "href": "/Trademark/TrademarkSavedApplications"
+              },
+              {
+                "text": "Anotaciones guardadas marcas",
+                "href": "/Trademark/TrademarkAnnotation"
+              },
+              {
+                "text": "Escritos guardados de marcas",
+                "href": "/Trademark/TrademarkSavedUserDocuments"
+              },
+              {
+                "text": "Tramitación",
+                "href": "#"
+              },
+              {
+                "text": "Solicitar marca",
+                "href": "/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Solicitar marca sistema de madrid",
+                "href": "/Home/RedirectToMadridWebsite"
+              },
+              {
+                "text": "Solicitar renovaciones",
+                "href": "/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Solicitar IG/DO nuevo",
+                "href": "/Trademark/TrademarkIGDO"
+              },
+              {
+                "text": "Solicitar anotación de marcas",
+                "href": "/Trademark/TrademarkAnnotation/FindAnnotation"
+              },
+              {
+                "text": "Presentar escritos de marcas",
+                "href": "/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Presentar demanda de oposición",
+                "href": "/Trademark/TrademarkOpposition"
+              },
+              {
+                "text": "Custodia de poderes y personerías",
+                "href": "/PowerOfAttorney"
+              },
+              {
+                "text": "Pagos",
+                "href": "#"
+              },
+              {
+                "text": "Pagar tasa de concesión final marcas",
+                "href": "/Trademark/TrademarkSecondPayment"
+              },
+              {
+                "text": "Pagar publicación en diario oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Marca/"
+              },
+              {
+                "text": "Otros pagos en línea marcas",
+                "href": "/Trademark/TrademarkPaymentCoupon"
+              },
+              {
+                "text": "Comprobantes para pago marcas",
+                "href": "/TgrPaymentCoupon/TrademarkTgrCoupon"
+              },
+              {
+                "text": "Servicios",
+                "href": "#"
+              },
+              {
+                "text": "Estados diarios de marcas",
+                "href": "/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Gaceta de marcas",
+                "href": "/GacetaMarcas"
+              },
+              {
+                "text": "Buscador marcas",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Expedientes digitales marcas",
+                "href": "/Trademark/TrademarkFile"
+              },
+              {
+                "text": "Consulta de marca, registro y dominio",
+                "href": "https://www.registrodeempresasysociedades.cl/MarcaDominio.aspx"
+              },
+              {
+                "text": "Datos abiertos marcas",
+                "href": "/OpenData/TrademarkOpenData"
+              },
+              {
+                "text": "Libro de registro de marcas",
+                "href": "/Trademark/TrademarkRegistrationBook"
+              },
+              {
+                "text": "Certificados de marcas",
+                "href": "/Trademark/TrademarkCertificate"
+              },
+              {
+                "text": "Clasificador productos y servicios",
+                "href": "/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Verificar certificados marcas",
+                "href": "/TitleAndCertificateValidator/TrademarkValidator"
+              },
+              {
+                "text": "Descargar formularios (PDF)",
+                "href": "/Trademark/TrademarkFormsForPrinting"
+              },
+              {
+                "text": "Mi INAPI",
+                "href": "#"
+              },
+              {
+                "text": "Notificaciones electrónicas patentes",
+                "href": "/NotificacionesPatentes"
+              },
+              {
+                "text": "Solicitudes guardadas de patentes",
+                "href": "/Patent/PatentSavedApplications"
+              },
+              {
+                "text": "Anotaciones guardadas patentes",
+                "href": "/Patent/PatentAnnotation"
+              },
+              {
+                "text": "Escritos guardados de patentes",
+                "href": "/Patent/PatentSavedUserDocuments"
+              },
+              {
+                "text": "Tramitación",
+                "href": "#"
+              },
+              {
+                "text": "Solicitar patente o modelo de utilidad",
+                "href": "/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Solicitar diseño o dibujo industrial",
+                "href": "/Patent/PatentApplication/IndexDesignOrIndustrialDrawing"
+              },
+              {
+                "text": "Solicitar anotación de patentes",
+                "href": "/Patent/PatentAnnotation/FindAnnotation"
+              },
+              {
+                "text": "Presentar escritos de patentes",
+                "href": "/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Custodia de poderes y personerías",
+                "href": "/PowerOfAttorney"
+              },
+              {
+                "text": "Pagos",
+                "href": "#"
+              },
+              {
+                "text": "Pagar tasa de presentación patentes",
+                "href": "/Patent/PatentFeePayment"
+              },
+              {
+                "text": "Pagar arancel pericial",
+                "href": "/Patent/PatentPaymentExternalExaminer"
+              },
+              {
+                "text": "Pagar derechos finales",
+                "href": "/Patent/PatentPaymentFinalRights"
+              },
+              {
+                "text": "Pagar tasas PCT fase internacional",
+                "href": "/Patent/PatentPaymentPCT"
+              },
+              {
+                "text": "Pagar publicación en el diario oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Patente/"
+              },
+              {
+                "text": "Otros pagos en línea patentes",
+                "href": "/Patent/PatentPaymentCoupon"
+              },
+              {
+                "text": "Comprobantes para pago patentes",
+                "href": "/TgrPaymentCoupon/PatentTgrCoupon"
+              },
+              {
+                "text": "Servicios",
+                "href": "#"
+              },
+              {
+                "text": "Estados diarios patentes",
+                "href": "/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Buscador patentes",
+                "href": "/Home/RedirectToPatentFinderWebsite"
+              },
+              {
+                "text": "Libro de registro de patentes",
+                "href": "/Patent/PatentRegistrationBook"
+              },
+              {
+                "text": "Datos abiertos patentes",
+                "href": "/OpenData/PatentOpenData"
+              },
+              {
+                "text": "Títulos y certificados patentes",
+                "href": "/Patent/PatentCertificate"
+              },
+              {
+                "text": "Verificar certificados patentes",
+                "href": "/TitleAndCertificateValidator/PatentValidator"
+              },
+              {
+                "text": "Descargar formularios (PDF)",
+                "href": "/Patent/PatentFormsForPrinting"
+              },
+              {
+                "text": "Documentación mínima PCT",
+                "href": "/Patent/AuthorityFilePCT"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "https://www.inapi.cl/docs/default-source/default-document-library/politica_de_privacidad.pdf?sfvrsn=b781d48b_2"
+              },
+              {
+                "text": "Iniciar Sesión",
+                "href": "/"
+              },
+              {
+                "text": "Contacto",
+                "href": "https://www.inapi.cl/contacto"
+              },
+              {
+                "text": "Facebook",
+                "href": "https://www.facebook.com/pages/category/Government-Building/Inapi-Chile-558741104230651/"
+              },
+              {
+                "text": "Twitter",
+                "href": "https://twitter.com/inapichile"
+              },
+              {
+                "text": "Instagram",
+                "href": "https://www.instagram.com/inapi_chile/"
+              },
+              {
+                "text": "Linkedin",
+                "href": "https://cl.linkedin.com/company/inapi-chile"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "https://www.inapi.cl/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "https://www.inapi.cl/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "https://www.inapi.cl/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "https://www.inapi.cl/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "https://www.inapi.cl/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "https://www.inapi.cl/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "https://www.inapi.cl/docs/default-source/default-document-library/politica_de_privacidad.pdf?sfvrsn=b781d48b_2"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados Actualizado: 24 de noviembre",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "INAPI. Todos los derechos reservados Actualizado: 24 de noviembre de 2026. v 2.3.121.0 Chat INAPI Contáctate con Nosotros",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 1734
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    },
+    {
+      "orden": 11,
+      "nombreUi": "Portal de Trámites (landing)",
+      "tipoPagina": "tramites",
+      "auditId": "tramites-inapi-cl_2026-08-27",
+      "url": "https://tramites.inapi.cl/",
+      "capturaFecha": "2026-11-30",
+      "views": [
+        {
+          "label": "principal",
+          "url": "https://tramites.inapi.cl/",
+          "screenshot": "auditorias/evidencias/lc-133-spotcheck/2026-11-30/orden-11-principal.png",
+          "extract": {
+            "url": "https://tramites.inapi.cl/",
+            "title": "INAPI — Portal de Trámites: Marcas, Patentes y más",
+            "links": [
+              {
+                "text": "Marcas",
+                "href": "#"
+              },
+              {
+                "text": "Mi INAPI",
+                "href": "#"
+              },
+              {
+                "text": "Notificaciones electrónicas marcas",
+                "href": "/Notificaciones"
+              },
+              {
+                "text": "Solicitudes guardadas de marcas",
+                "href": "/Trademark/TrademarkSavedApplications"
+              },
+              {
+                "text": "Anotaciones guardadas marcas",
+                "href": "/Trademark/TrademarkAnnotation"
+              },
+              {
+                "text": "Escritos guardados de marcas",
+                "href": "/Trademark/TrademarkSavedUserDocuments"
+              },
+              {
+                "text": "Tramitación",
+                "href": "#"
+              },
+              {
+                "text": "Solicitar marca",
+                "href": "/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Solicitar marca sistema de madrid",
+                "href": "/Home/RedirectToMadridWebsite"
+              },
+              {
+                "text": "Solicitar renovaciones",
+                "href": "/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Solicitar IG/DO nuevo",
+                "href": "/Trademark/TrademarkIGDO"
+              },
+              {
+                "text": "Solicitar anotación de marcas",
+                "href": "/Trademark/TrademarkAnnotation/FindAnnotation"
+              },
+              {
+                "text": "Presentar escritos de marcas",
+                "href": "/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Presentar demanda de oposición",
+                "href": "/Trademark/TrademarkOpposition"
+              },
+              {
+                "text": "Custodia de poderes y personerías",
+                "href": "/PowerOfAttorney"
+              },
+              {
+                "text": "Pagos",
+                "href": "#"
+              },
+              {
+                "text": "Pagar tasa de concesión final marcas",
+                "href": "/Trademark/TrademarkSecondPayment"
+              },
+              {
+                "text": "Pagar publicación en diario oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Marca/"
+              },
+              {
+                "text": "Otros pagos en línea marcas",
+                "href": "/Trademark/TrademarkPaymentCoupon"
+              },
+              {
+                "text": "Comprobantes para pago marcas",
+                "href": "/TgrPaymentCoupon/TrademarkTgrCoupon"
+              },
+              {
+                "text": "Servicios",
+                "href": "#"
+              },
+              {
+                "text": "Estados diarios de marcas",
+                "href": "/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Gaceta de marcas",
+                "href": "/GacetaMarcas"
+              },
+              {
+                "text": "Buscador marcas",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Expedientes digitales marcas",
+                "href": "/Trademark/TrademarkFile"
+              },
+              {
+                "text": "Consulta de marca, registro y dominio",
+                "href": "https://www.registrodeempresasysociedades.cl/MarcaDominio.aspx"
+              },
+              {
+                "text": "Datos abiertos marcas",
+                "href": "/OpenData/TrademarkOpenData"
+              },
+              {
+                "text": "Libro de registro de marcas",
+                "href": "/Trademark/TrademarkRegistrationBook"
+              },
+              {
+                "text": "Certificados de marcas",
+                "href": "/Trademark/TrademarkCertificate"
+              },
+              {
+                "text": "Clasificador productos y servicios",
+                "href": "/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Verificar certificados marcas",
+                "href": "/TitleAndCertificateValidator/TrademarkValidator"
+              },
+              {
+                "text": "Descargar formularios (PDF)",
+                "href": "/Trademark/TrademarkFormsForPrinting"
+              },
+              {
+                "text": "Patentes",
+                "href": "#"
+              },
+              {
+                "text": "Mi INAPI",
+                "href": "#"
+              },
+              {
+                "text": "Notificaciones electrónicas patentes",
+                "href": "/NotificacionesPatentes"
+              },
+              {
+                "text": "Solicitudes guardadas de patentes",
+                "href": "/Patent/PatentSavedApplications"
+              },
+              {
+                "text": "Anotaciones guardadas patentes",
+                "href": "/Patent/PatentAnnotation"
+              },
+              {
+                "text": "Escritos guardados de patentes",
+                "href": "/Patent/PatentSavedUserDocuments"
+              },
+              {
+                "text": "Tramitación",
+                "href": "#"
+              },
+              {
+                "text": "Solicitar patente o modelo de utilidad",
+                "href": "/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Solicitar diseño o dibujo industrial",
+                "href": "/Patent/PatentApplication/IndexDesignOrIndustrialDrawing"
+              },
+              {
+                "text": "Solicitar anotación de patentes",
+                "href": "/Patent/PatentAnnotation/FindAnnotation"
+              },
+              {
+                "text": "Presentar escritos de patentes",
+                "href": "/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Custodia de poderes y personerías",
+                "href": "/PowerOfAttorney"
+              },
+              {
+                "text": "Pagos",
+                "href": "#"
+              },
+              {
+                "text": "Pagar tasa de presentación patentes",
+                "href": "/Patent/PatentFeePayment"
+              },
+              {
+                "text": "Pagar arancel pericial",
+                "href": "/Patent/PatentPaymentExternalExaminer"
+              },
+              {
+                "text": "Pagar derechos finales",
+                "href": "/Patent/PatentPaymentFinalRights"
+              },
+              {
+                "text": "Pagar tasas PCT fase internacional",
+                "href": "/Patent/PatentPaymentPCT"
+              },
+              {
+                "text": "Pagar publicación en el diario oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Patente/"
+              },
+              {
+                "text": "Otros pagos en línea patentes",
+                "href": "/Patent/PatentPaymentCoupon"
+              },
+              {
+                "text": "Comprobantes para pago patentes",
+                "href": "/TgrPaymentCoupon/PatentTgrCoupon"
+              },
+              {
+                "text": "Servicios",
+                "href": "#"
+              },
+              {
+                "text": "Estados diarios patentes",
+                "href": "/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Buscador patentes",
+                "href": "/Home/RedirectToPatentFinderWebsite"
+              },
+              {
+                "text": "Libro de registro de patentes",
+                "href": "/Patent/PatentRegistrationBook"
+              },
+              {
+                "text": "Datos abiertos patentes",
+                "href": "/OpenData/PatentOpenData"
+              },
+              {
+                "text": "Títulos y certificados patentes",
+                "href": "/Patent/PatentCertificate"
+              },
+              {
+                "text": "Verificar certificados patentes",
+                "href": "/TitleAndCertificateValidator/PatentValidator"
+              },
+              {
+                "text": "Descargar formularios (PDF)",
+                "href": "/Patent/PatentFormsForPrinting"
+              },
+              {
+                "text": "Documentación mínima PCT",
+                "href": "/Patent/AuthorityFilePCT"
+              },
+              {
+                "text": "Home",
+                "href": "/"
+              },
+              {
+                "text": "Iniciar Sesión",
+                "href": "/"
+              },
+              {
+                "text": "Marcas",
+                "href": "#"
+              },
+              {
+                "text": "Patentes",
+                "href": "#"
+              },
+              {
+                "text": "Mi INAPI",
+                "href": "#"
+              },
+              {
+                "text": "Notificaciones electrónicas marcas",
+                "href": "/Notificaciones"
+              },
+              {
+                "text": "Solicitudes guardadas de marcas",
+                "href": "/Trademark/TrademarkSavedApplications"
+              },
+              {
+                "text": "Anotaciones guardadas marcas",
+                "href": "/Trademark/TrademarkAnnotation"
+              },
+              {
+                "text": "Escritos guardados de marcas",
+                "href": "/Trademark/TrademarkSavedUserDocuments"
+              },
+              {
+                "text": "Tramitación",
+                "href": "#"
+              },
+              {
+                "text": "Solicitar marca",
+                "href": "/Trademark/TrademarkApplication/IndexTrademark"
+              },
+              {
+                "text": "Solicitar marca sistema de madrid",
+                "href": "/Home/RedirectToMadridWebsite"
+              },
+              {
+                "text": "Solicitar renovaciones",
+                "href": "/Trademark/TrademarkRenewalApplication"
+              },
+              {
+                "text": "Solicitar IG/DO nuevo",
+                "href": "/Trademark/TrademarkIGDO"
+              },
+              {
+                "text": "Solicitar anotación de marcas",
+                "href": "/Trademark/TrademarkAnnotation/FindAnnotation"
+              },
+              {
+                "text": "Presentar escritos de marcas",
+                "href": "/Trademark/TrademarkUserDocument"
+              },
+              {
+                "text": "Presentar demanda de oposición",
+                "href": "/Trademark/TrademarkOpposition"
+              },
+              {
+                "text": "Custodia de poderes y personerías",
+                "href": "/PowerOfAttorney"
+              },
+              {
+                "text": "Pagos",
+                "href": "#"
+              },
+              {
+                "text": "Pagar tasa de concesión final marcas",
+                "href": "/Trademark/TrademarkSecondPayment"
+              },
+              {
+                "text": "Pagar publicación en diario oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Marca/"
+              },
+              {
+                "text": "Otros pagos en línea marcas",
+                "href": "/Trademark/TrademarkPaymentCoupon"
+              },
+              {
+                "text": "Comprobantes para pago marcas",
+                "href": "/TgrPaymentCoupon/TrademarkTgrCoupon"
+              },
+              {
+                "text": "Servicios",
+                "href": "#"
+              },
+              {
+                "text": "Estados diarios de marcas",
+                "href": "/EstadosDiariosMarcas"
+              },
+              {
+                "text": "Gaceta de marcas",
+                "href": "/GacetaMarcas"
+              },
+              {
+                "text": "Buscador marcas",
+                "href": "https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx"
+              },
+              {
+                "text": "Expedientes digitales marcas",
+                "href": "/Trademark/TrademarkFile"
+              },
+              {
+                "text": "Consulta de marca, registro y dominio",
+                "href": "https://www.registrodeempresasysociedades.cl/MarcaDominio.aspx"
+              },
+              {
+                "text": "Datos abiertos marcas",
+                "href": "/OpenData/TrademarkOpenData"
+              },
+              {
+                "text": "Libro de registro de marcas",
+                "href": "/Trademark/TrademarkRegistrationBook"
+              },
+              {
+                "text": "Certificados de marcas",
+                "href": "/Trademark/TrademarkCertificate"
+              },
+              {
+                "text": "Clasificador productos y servicios",
+                "href": "/Trademark/TrademarkNizaClassifier"
+              },
+              {
+                "text": "Verificar certificados marcas",
+                "href": "/TitleAndCertificateValidator/TrademarkValidator"
+              },
+              {
+                "text": "Descargar formularios (PDF)",
+                "href": "/Trademark/TrademarkFormsForPrinting"
+              },
+              {
+                "text": "Mi INAPI",
+                "href": "#"
+              },
+              {
+                "text": "Notificaciones electrónicas patentes",
+                "href": "/NotificacionesPatentes"
+              },
+              {
+                "text": "Solicitudes guardadas de patentes",
+                "href": "/Patent/PatentSavedApplications"
+              },
+              {
+                "text": "Anotaciones guardadas patentes",
+                "href": "/Patent/PatentAnnotation"
+              },
+              {
+                "text": "Escritos guardados de patentes",
+                "href": "/Patent/PatentSavedUserDocuments"
+              },
+              {
+                "text": "Tramitación",
+                "href": "#"
+              },
+              {
+                "text": "Solicitar patente o modelo de utilidad",
+                "href": "/Patent/PatentApplication/IndexUtilityModelOrPatent"
+              },
+              {
+                "text": "Solicitar diseño o dibujo industrial",
+                "href": "/Patent/PatentApplication/IndexDesignOrIndustrialDrawing"
+              },
+              {
+                "text": "Solicitar anotación de patentes",
+                "href": "/Patent/PatentAnnotation/FindAnnotation"
+              },
+              {
+                "text": "Presentar escritos de patentes",
+                "href": "/Patent/PatentUserDocument"
+              },
+              {
+                "text": "Custodia de poderes y personerías",
+                "href": "/PowerOfAttorney"
+              },
+              {
+                "text": "Pagos",
+                "href": "#"
+              },
+              {
+                "text": "Pagar tasa de presentación patentes",
+                "href": "/Patent/PatentFeePayment"
+              },
+              {
+                "text": "Pagar arancel pericial",
+                "href": "/Patent/PatentPaymentExternalExaminer"
+              },
+              {
+                "text": "Pagar derechos finales",
+                "href": "/Patent/PatentPaymentFinalRights"
+              },
+              {
+                "text": "Pagar tasas PCT fase internacional",
+                "href": "/Patent/PatentPaymentPCT"
+              },
+              {
+                "text": "Pagar publicación en el diario oficial",
+                "href": "https://pagos.diarioficial.cl/Servicios/Patente/"
+              },
+              {
+                "text": "Otros pagos en línea patentes",
+                "href": "/Patent/PatentPaymentCoupon"
+              },
+              {
+                "text": "Comprobantes para pago patentes",
+                "href": "/TgrPaymentCoupon/PatentTgrCoupon"
+              },
+              {
+                "text": "Servicios",
+                "href": "#"
+              },
+              {
+                "text": "Estados diarios patentes",
+                "href": "/EstadosDiariosPatentes"
+              },
+              {
+                "text": "Buscador patentes",
+                "href": "/Home/RedirectToPatentFinderWebsite"
+              },
+              {
+                "text": "Libro de registro de patentes",
+                "href": "/Patent/PatentRegistrationBook"
+              },
+              {
+                "text": "Datos abiertos patentes",
+                "href": "/OpenData/PatentOpenData"
+              },
+              {
+                "text": "Títulos y certificados patentes",
+                "href": "/Patent/PatentCertificate"
+              },
+              {
+                "text": "Verificar certificados patentes",
+                "href": "/TitleAndCertificateValidator/PatentValidator"
+              },
+              {
+                "text": "Descargar formularios (PDF)",
+                "href": "/Patent/PatentFormsForPrinting"
+              },
+              {
+                "text": "Documentación mínima PCT",
+                "href": "/Patent/AuthorityFilePCT"
+              },
+              {
+                "text": "inapi@inapi.cl",
+                "href": "mailto:inapi@inapi.cl"
+              },
+              {
+                "text": "ClaveÚnica",
+                "href": "/Account/ClaveUnicaRedirect"
+              },
+              {
+                "text": "Clave INAPI",
+                "href": "/Account/Login"
+              },
+              {
+                "text": "claveunica.gob.cl",
+                "href": "https://claveunica.gob.cl/"
+              },
+              {
+                "text": "Contacto",
+                "href": "https://www.inapi.cl/contacto"
+              },
+              {
+                "text": "Facebook",
+                "href": "https://www.facebook.com/pages/category/Government-Building/Inapi-Chile-558741104230651/"
+              },
+              {
+                "text": "Twitter",
+                "href": "https://twitter.com/inapichile"
+              },
+              {
+                "text": "Instagram",
+                "href": "https://www.instagram.com/inapi_chile/"
+              },
+              {
+                "text": "Linkedin",
+                "href": "https://cl.linkedin.com/company/inapi-chile"
+              },
+              {
+                "text": "Atajos del Teclado",
+                "href": "https://www.inapi.cl/atajos-del-teclado"
+              },
+              {
+                "text": "Descarga de Visualizadores",
+                "href": "https://www.inapi.cl/descarga-de-visualizadores"
+              },
+              {
+                "text": "Glosario",
+                "href": "https://www.inapi.cl/glosario"
+              },
+              {
+                "text": "Mapa del Sitio",
+                "href": "https://www.inapi.cl/mapa-del-sitio"
+              },
+              {
+                "text": "Uso de los Contenidos de este Sitio",
+                "href": "https://www.inapi.cl/uso-de-los-contenidos-de-este-sitio"
+              },
+              {
+                "text": "Accesibilidad",
+                "href": "https://www.inapi.cl/accesibilidad"
+              },
+              {
+                "text": "Política de privacidad",
+                "href": "https://www.inapi.cl/docs/default-source/default-document-library/politica_de_privacidad.pdf?sfvrsn=b781d48b_2"
+              }
+            ],
+            "snippetsWithYear": [
+              {
+                "year": 2026,
+                "excerpt": "de los Contenidos de este Sitio Accesibilidad Política de privacidad ©2026 INAPI. Todos los derechos reservados Actualizado: 24 de noviembre",
+                "hasArchiveLabel": false
+              },
+              {
+                "year": 2026,
+                "excerpt": "INAPI. Todos los derechos reservados Actualizado: 24 de noviembre de 2026. v 2.3.121.0 Chat INAPI Contáctate con Nosotros",
+                "hasArchiveLabel": false
+              }
+            ],
+            "archiveLabeledLinks": [],
+            "suspectUnlabeled": [],
+            "bodyTextLength": 1234
+          }
+        }
+      ],
+      "heuristicVerdict": "no_aplica",
+      "heuristicNotes": [
+        "No se detectan versiones anteriores de contenido coexistiendo en pantalla."
+      ]
+    }
+  ]
+}
