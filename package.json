@@ -13,6 +13,7 @@
     "generate:mei-catalog": "bun run src/scripts/generate-mei-catalog-json.ts",
     "export:mei-xlsx": "bun run src/scripts/export-mei-xlsx.ts",
     "capture:tramites-html": "bun run src/scripts/capture-tramites-html.ts",
+    "spotcheck:lc-133-meta-mei": "bun run src/scripts/spotcheck-lc-133-meta-mei.ts",
     "capture:evidencias-visuales": "bun run src/scripts/capture-evidencias-visuales.ts",
     "generate:word-correcciones": "bun run src/scripts/generate-word-correcciones.ts",
     "extract:words-solicitudes": "python3 src/scripts/extract-words-solicitudes-inventario.py",

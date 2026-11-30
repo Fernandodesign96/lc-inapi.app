@@ -35,7 +35,7 @@ Inventario extraído (`docs/lenguaje-claro-web/`):
 | `scripts/generar_planilla.py` | Excel: Resumen, Cambios, Detalle, Preguntas, Notas + LibreOffice. |
 | `scripts/anotar_capturas.py` | Recuadros rojo / amarillo / verde / gris (Pillow). |
 
-Diseño de la skill: **Claude (web o app) + `web_fetch` + Excel + PNG**, una URL, sin Playwright, sin repo, sin 51 `LC-*`.
+Diseño de la skill: **Claude (web o app) +** `web_fetch` **+ Excel + PNG**, una URL, sin Playwright, sin repo, sin 51 `LC-`*.
 
 ---
 
@@ -69,7 +69,7 @@ flowchart TB
 | --- | --- | --- |
 | Unidad de evaluación | Una URL; **prohibido** abrir destinos | Una URL = un JSON; en hubs **sí** abrir destino de 1 clic (C-2026-11-04a) |
 | Captura | Usuario pega PNG; si no, «No verificable» | Playwright MCP + HTML + a11y; evidencias `S0N` |
-| Criterios | 15 indicadores IEW, **48 preguntas** | **51** `LC-*` (48 IEW + 3 IESD: `LC-5.2.1-01`, `LC-5.2.2-01`, `LC-5.2.4-01`) |
+| Criterios | 15 indicadores IEW, **48 preguntas** | **51** `LC-`* (48 IEW + 3 IESD: `LC-5.2.1-01`, `LC-5.2.2-01`, `LC-5.2.4-01`) |
 | Respuesta | Sí / No / No aplica / **No verificable** | `cumple` / `incumple` / `no_aplica` (sin «no verificable») |
 | Score | 0–3 por indicador (umbrales 100 % / 60 % / >0); % nivel = suma/3N; % global = Sí / aplicables | Un estado por `LC-*`; % = cumple / (cumple+incumple); umbral URL ≤80 / 81–90,9 / ≥91 |
 | Prioridad | Alta/Media/Baja según nivel IEW + puntaje 0–3 | `severidad` alta/media/baja **solo** si `incumple`; etiqueta MEI distinta |
@@ -82,25 +82,25 @@ flowchart TB
 
 ## 3. Tabla de equivalencias (criterio ↔ `LC-*`)
 
-La numeración **1.1.1 … 1.3.3** es la misma familia IEW. En el MVP cada **pregunta** es un `LC-*`; en la skill cada **indicador** agrupa N Sí/No y sale un 0–3.
+La numeración **1.1.1 … 1.3.3** es la misma familia IEW. En el MVP cada **pregunta** es un `LC-`*; en la skill cada **indicador** agrupa N Sí/No y sale un 0–3.
 
-| Indicador skill | Preguntas | `LC-*` MVP | Nota |
-| --- | --- | --- | --- |
-| 1.1.1 Fiabilidad | 1 | `LC-1.1.1-01` | Alineado. |
-| 1.1.2 Completitud | 4 | `LC-1.1.2-01` … `-04` | P3 datos clave = calibración 04b/17a (inserción, no aplastar H1). P4 trámites = `LC-1.1.2-04`; en MVP **no** usar «no es trámite» para el 12 (`LC-1.1.2-03`). |
-| 1.1.3 Lenguaje plano | 6 | `LC-1.1.3-01` … `-06` | Conceptos oficiales: skill pide no-jerga; MVP **conserva** Observancia/PCT + glosa hover (04c/17a). |
-| 1.1.4 Actualización | 1 | `LC-1.1.4-01` | Skill: fecha o vigencia. MVP: «Actualizado» **solo en el pie** junto al © (04d/05c); © solo **no** cuenta. |
-| 1.1.5 Ortografía | 3 | `LC-1.1.5-01` … `-03` | Skill: >1 error → No al indicador. MVP: cada pregunta aparte; más de un texto = N filas `sustituciones`. |
-| 1.1.6 PI | 2 | `LC-1.1.6-01` … `-02` | Skill: enlace basta, no abrir. MVP igual en espíritu; búsqueda inversa → skill «No verificable». |
-| 1.1.7 Privacidad | 3 | `LC-1.1.7-01` … `-03` | MVP: RUT institucional = cumple; sesión autenticada §19. |
-| 1.1.8 Sensibles | 3 | `LC-1.1.8-01` … `-03` | Alineado si no hay menores/violencia en la URL. |
-| 1.2.1 Claridad | **5** | `LC-1.2.1-01`…`-05` **+ `LC-5.2.1-01`** | Skill **no** tiene la pregunta IESD de FAQ del servicio. |
-| 1.2.2 Concisión | **5** | `LC-1.2.2-01`…`-05` **+ `LC-5.2.2-01`** | Skill **no** tiene la fila IESD extra de concisión. |
-| 1.2.3 Legibilidad | 3 | `LC-1.2.3-01` … `-03` | Skill marca alineación «No verificable» sin captura. |
-| 1.2.4 Escritura web | **8** | `LC-1.2.4-01`…`-08` **+ `LC-5.2.4-01`** | CTA/rótulos (`LC-5.2.4-01`) es la 9.ª fila MVP; skill la mezcla en 1.2.4 o no la evalúa como IESD. LINK EXTERNO: MVP **eliminar** (04e). |
-| 1.3.1 Visualización | 1 | `LC-1.3.1-01` | MVP: no usar este id para `alt`/WCAG (§23). |
-| 1.3.2 Objetividad | 2 | `LC-1.3.2-01` … `-02` | Skill umbral ~80 % de adjetivos: aproximado. |
-| 1.3.3 Archivo | 1 | `LC-1.3.3-01` | Skill: sin archivo → **No aplica**. No marcar No por ausencia. |
+| Indicador skill      | Preguntas | `LC-*` MVP                              | Nota                                                                                                                                                          |
+| -------------------- | --------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1.1.1 Fiabilidad     | 1         | `LC-1.1.1-01`                           | Alineado.                                                                                                                                                     |
+| 1.1.2 Completitud    | 4         | `LC-1.1.2-01` … `-04`                   | P3 datos clave = calibración 04b/17a (inserción, no aplastar H1). P4 trámites = `LC-1.1.2-04`; en MVP **no** usar «no es trámite» para el 12 (`LC-1.1.2-03`). |
+| 1.1.3 Lenguaje plano | 6         | `LC-1.1.3-01` … `-06`                   | Conceptos oficiales: skill pide no-jerga; MVP **conserva** Observancia/PCT + glosa hover (04c/17a).                                                           |
+| 1.1.4 Actualización  | 1         | `LC-1.1.4-01`                           | Skill: fecha o vigencia. MVP: «Actualizado» **solo en el pie** junto al © (04d/05c); © solo **no** cuenta.                                                    |
+| 1.1.5 Ortografía     | 3         | `LC-1.1.5-01` … `-03`                   | Skill: >1 error → No al indicador. MVP: cada pregunta aparte; más de un texto = N filas `sustituciones`.                                                      |
+| 1.1.6 PI             | 2         | `LC-1.1.6-01` … `-02`                   | Skill: enlace basta, no abrir. MVP igual en espíritu; búsqueda inversa → skill «No verificable».                                                              |
+| 1.1.7 Privacidad     | 3         | `LC-1.1.7-01` … `-03`                   | MVP: RUT institucional = cumple; sesión autenticada §19.                                                                                                      |
+| 1.1.8 Sensibles      | 3         | `LC-1.1.8-01` … `-03`                   | Alineado si no hay menores/violencia en la URL.                                                                                                               |
+| 1.2.1 Claridad       | **5**     | `LC-1.2.1-01`…`-05` **+** `LC-5.2.1-01` | Skill **no** tiene la pregunta IESD de FAQ del servicio.                                                                                                      |
+| 1.2.2 Concisión      | **5**     | `LC-1.2.2-01`…`-05` **+** `LC-5.2.2-01` | Skill **no** tiene la fila IESD extra de concisión.                                                                                                           |
+| 1.2.3 Legibilidad    | 3         | `LC-1.2.3-01` … `-03`                   | Skill marca alineación «No verificable» sin captura.                                                                                                          |
+| 1.2.4 Escritura web  | **8**     | `LC-1.2.4-01`…`-08` **+** `LC-5.2.4-01` | CTA/rótulos (`LC-5.2.4-01`) es la 9.ª fila MVP; skill la mezcla en 1.2.4 o no la evalúa como IESD. LINK EXTERNO: MVP **eliminar** (04e).                      |
+| 1.3.1 Visualización  | 1         | `LC-1.3.1-01`                           | MVP: no usar este id para `alt`/WCAG (§23).                                                                                                                   |
+| 1.3.2 Objetividad    | 2         | `LC-1.3.2-01` … `-02`                   | Skill umbral ~80 % de adjetivos: aproximado.                                                                                                                  |
+| 1.3.3 Archivo        | 1         | `LC-1.3.3-01`                           | Skill: sin archivo → **No aplica**. No marcar No por ausencia.                                                                                                |
 
 **Score**
 
@@ -146,7 +146,7 @@ Colores de captura skill (rojo 1.1 / amarillo 1.2 / verde 1.3) ≠ colores Word 
 7. **Evaluación parcial por nivel** (solo imprescindibles) que la skill permite. El MVP exige cobertura 51.
 8. **Independencia de máquina**: la skill corre en Claude.ai con `/mnt/user-data`. El MVP asume bun, Playwright, paths de Windows/WSL.
 
-Útil para **complementar auditorías ya hechas**: reproyectar un JSON de 51 `LC-*` a 15 indicadores 0–3 y a la planilla, para contrastar con lo que el jefe obtiene solo con Claude.
+Útil para **complementar auditorías ya hechas**: reproyectar un JSON de 51 `LC-`* a 15 indicadores 0–3 y a la planilla, para contrastar con lo que el jefe obtiene solo con Claude.
 
 ---
 
@@ -156,11 +156,11 @@ Colores de captura skill (rojo 1.1 / amarillo 1.2 / verde 1.3) ≠ colores Word 
 2. **Calibraciones INAPI** C-2026-11-04a–f, 05a–c, 09a/b, 10a/b, **17a/b**: origen↔destino, fecha solo en pie, no reescribir misión/visión/objetivos, no renombrar menú (hover), no fusionar H1+pestañas, presupuesto 15 h, Word 5 columnas, avisos con hechos.
 3. **Contradicción de alcance:** la skill **prohíbe** abrir «Para informarse», noticias, privacidad. El MVP **exige** abrir destinos de 1 clic en hubs y no citar el destino como Texto de esta URL. Sin esto, Completitud/datos clave de Portada/Marcas queda corta.
 4. **Playwright / DOM / sesión** (trámites, ClaveÚnica §19). `web_fetch` no ve CSS de mayúsculas ni modales.
-5. **Estados `cumple`/`incumple`/`severidad`** y umbral de **aceptación de URL** (rechazado / aceptado con observaciones / aprobado).
-6. **Entrega CMS:** 4 campos ciudadanos, `ubicacion_pantalla`, propuesto pegable, **prohibido** `LC-*` en Observaciones del Word proveedor, original vacío si inserción.
+5. **Estados** `cumple`**/**`incumple`**/**`severidad` y umbral de **aceptación de URL** (rechazado / aceptado con observaciones / aprobado).
+6. **Entrega CMS:** 4 campos ciudadanos, `ubicacion_pantalla`, propuesto pegable, **prohibido** `LC-`* en Observaciones del Word proveedor, original vacío si inserción.
 7. **Arquitectura §17:** D0 texto ascendente, 15 subagentes, 5 sub-subagentes, gate §22.12 (37–42).
 8. **Agrupación de sitio y avisos TIC:** `patron_sistema`, 130 avisos, HTML propuesto.
-9. **Ids de criterio máquina** `LC-*` y mapa PTD Hito→Tarea (`ptdHitoTareaPorCriterio`). La skill solo habla 1.1.5.
+9. **Ids de criterio máquina** `LC-`* y mapa PTD Hito→Tarea (`ptdHitoTareaPorCriterio`). La skill solo habla 1.1.5.
 10. **RAG / Prompt 6 vivo** y consistencia entre URLs de la muestra META MEI.
 11. **Rutas y recálculo:** `/mnt/user-data`, LibreOffice, skill `xlsx` de Claude.ai — no portables a Windows empresa sin adaptar.
 12. **Hero / noticias:** la skill puede **inventar** copy en `cambio`; el MVP lo prohíbe (Casos 2 y 8) y pide encargo a Comunicaciones.
@@ -205,7 +205,7 @@ Un script en el MVP, p. ej. `src/scripts/export-pauta-iew.ts`:
 
 Así se **complementan auditorías recientes** (lo que pidió el jefe): la skill no reaudita a ciegas; se ve qué preguntas IEW el MVP ya cubrió y cuáles la skill marcaría No verificable.
 
-Dirección inversa (skill → MVP): un `informe.json` **no** genera 51 filas ni `sustituciones[]` CMS. Haría falta un mapeo pregunta→`LC-*` y reescritura de propuesto (skill 02). No automatizar eso hasta fijar el puente 51→IEW.
+Dirección inversa (skill → MVP): un `informe.json` **no** genera 51 filas ni `sustituciones[]` CMS. Haría falta un mapeo pregunta→`LC-`* y reescritura de propuesto (skill 02). No automatizar eso hasta fijar el puente 51→IEW.
 
 ---
 
