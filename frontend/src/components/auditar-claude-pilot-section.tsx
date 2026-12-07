@@ -198,26 +198,33 @@ export function AuditarClaudePilotSection() {
 
         <div className="mt-6 rounded-md border border-border p-4">
           <h3 className="text-sm font-semibold text-foreground">
-            Solicitudes de corrección — sitio informativo (9 URLs)
+            Evidencias de correcciones — Words consolidados
           </h3>
           <p className="mt-1 text-sm text-muted-foreground">
-            Words consolidados tras la reunión con Comunicaciones: al proveedor
-            solo cambios de texto existente (y subtítulos de acrónimos/conceptos);
-            el resto (estructura, hover, contenido nuevo) queda para una etapa
-            futura.
+            Formularios con capturas Antes/Después y columna Observaciones
+            (hito, criterio y cumplimiento en negrita; pregunta del checklist LC
+            en texto plano). Trámites URL 10–11 cerrados; parte 1 y 2 cubren el
+            sitio informativo www.inapi.cl.
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
             <Button type="button" size="sm" asChild>
-              <a
-                href="/api/solicitudes-correcciones/proveedor/docx"
-                download
-              >
-                Descargar Word proveedor (texto)
+              <a href="/api/auditorias-finales/docx/www-parte1" download>
+                Descargar — www.inapi.cl parte 1
+              </a>
+            </Button>
+            <Button type="button" size="sm" asChild>
+              <a href="/api/auditorias-finales/docx/www-parte2" download>
+                Descargar — www.inapi.cl parte 2
               </a>
             </Button>
             <Button type="button" size="sm" variant="secondary" asChild>
-              <a href="/api/solicitudes-correcciones/futuro/docx" download>
-                Descargar Word futuro (desarrollo)
+              <a href="/api/auditorias-finales/docx/tramites-siac" download>
+                Descargar — tramites SIAC
+              </a>
+            </Button>
+            <Button type="button" size="sm" variant="secondary" asChild>
+              <a href="/api/auditorias-finales/docx/tramites-portal" download>
+                Descargar — tramites portal
               </a>
             </Button>
           </div>

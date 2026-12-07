@@ -36,6 +36,11 @@ import {
   type FileChild,
 } from "docx"
 
+import {
+  enrichObservacionesText,
+  observacionesParagraphLines,
+} from "../lib/observaciones-checklist-word"
+
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const REPO = resolve(__dirname, "../..")
 const SRC_DIR = join(REPO, "docs/words-solicitudes-correccion")
@@ -426,6 +431,38 @@ function textCell(text: string, width: number): TableCell {
   })
 }
 
+function obsCell(obsRaw: string, footerExtra: string, width: number): TableCell {
+  const enriched = enrichObservacionesText(obsRaw)
+  const footer = footerExtra.trim() ? footerExtra.split("\n\n") : []
+  const lines =
+    enriched.blocks.length > 0
+      ? observacionesParagraphLines(enriched, footer)
+      : [
+          ...obsRaw.split("\n").map((t) => ({ text: t, bold: false })),
+          ...footer.flatMap((f) => f.split("\n").map((t) => ({ text: t, bold: false }))),
+        ]
+
+  const paragraphs: Paragraph[] = lines.map(({ text, bold }) =>
+    text === ""
+      ? new Paragraph({ children: [] })
+      : new Paragraph({ children: [run(text, { bold })] }),
+  )
+  if (paragraphs.length === 0) paragraphs.push(para(" "))
+
+  return new TableCell({
+    width: { size: width, type: WidthType.DXA },
+    margins: {
+      top: CELL_PAD,
+      bottom: CELL_PAD,
+      left: CELL_PAD,
+      right: CELL_PAD,
+    },
+    borders: CELL_BORDERS,
+    verticalAlign: VerticalAlign.TOP,
+    children: paragraphs,
+  })
+}
+
 function headerCell(text: string, width: number): TableCell {
   return new TableCell({
     width: { size: width, type: WidthType.DXA },
@@ -550,8 +587,7 @@ async function buildDoc(
   const dataRows = rows.map((r, idx) => {
     const n = idx + 1
     const link = normUrl(r.link, r.default_url)
-    const obsExtra = [
-      r.observaciones,
+    const obsFooter = [
       `Origen: Word ${r.source_id} · fila ${r.numero_original} · ${r.source_file}`,
       r.synthetic ? "Fila sintetizada / reescrita según reunión Comunicaciones 2026-11-11." : null,
     ]
@@ -564,7 +600,7 @@ async function buildDoc(
         textCell(link, widths[1]!),
         textCell(r.original, widths[2]!),
         textCell(r.propuesto, widths[3]!),
-        textCell(obsExtra, widths[4]!),
+        obsCell(r.observaciones, obsFooter, widths[4]!),
       ],
     })
   })

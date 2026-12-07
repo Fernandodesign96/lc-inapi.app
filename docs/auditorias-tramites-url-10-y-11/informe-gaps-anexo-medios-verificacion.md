@@ -1,58 +1,70 @@
-# Informe: Anexo medios de verificación vs 11 URLs + avisos
+# Informe: Anexo medios de verificación — Contenido y lenguaje claro
 
-**Fecha:** 2026-11-09  
+**Fecha:** 2026-12-07 (alcance acotado; versión anterior 2026-11-09)  
 **Fuente:** `Anexo_ orientación para la construcción de medios de verificación de los hitos del plan de TD (3).xlsx` — hoja **D. Calidad web**  
-**Alcance contrastado:** 11 URLs META MEI + auditoría de avisos de mantenimiento/informativos
+**Alcance contrastado:** solo iniciativas de la subdimensión **Contenido y lenguaje claro**:
+
+| ID iniciativa | Instrumento | n° subdim | Hitos en hoja |
+| --- | --- | --- | --- |
+| **PTD-D2.1-CL1** | Pauta de evaluación de sitios web | 1 | **13** |
+| **PTD-D2.2-CL5** | Pauta de evaluación de servicios digitales | 5 | **9** |
+| **PTD-D2.3-CL5** | Pauta de evaluación de servicios digitales con SIMPLE | 5 | **7** |
+
+**Total hitos en alcance:** **29** (no se evalúan el resto de subdimensiones de D. Calidad web: arquitectura, rendimiento, móvil, atención ciudadana, etc.).
+
+**Evidencia del piloto:** 11 URLs META MEI (`www.inapi.cl` + `tramites.inapi.cl`), checklist PTD-LC v3.0 (51 criterios), Words de evidencias en `docs/auditorias-finales/`, avisos de sistemas (copy).
+
+---
 
 ## Resumen ejecutivo
 
-El piloto LC (checklist PTD-LC v3.0, 51 criterios) **cubre bien** la dimensión de **contenido / lenguaje claro / formularios / rótulos** de D2.1 (sitios) y D2.2 (servicios digitales). **No cumple por sí solo** el anexo completo: faltan medios de verificación técnicos (uptime, PageSpeed, W3C, TLS, capturas de a11y instrumental, grabaciones cortas) y varios hitos de arquitectura, búsqueda, móvil, transparencia y promoción que el checklist LC no mide o solo toca de forma parcial.
+El piloto LC **está alineado** con la brecha STD de esta subdimensión (*claridad, relevancia, actualización, precisión, fiabilidad* en contenidos). Para **PTD-D2.1-CL1** y **PTD-D2.2-CL5** en la muestra auditada, el paquete (informes LC + Words con capturas Antes/Después + trámites URL 10–11 cerrados) **cubre de forma sustantiva** los medios tipo «captura de contenido en lenguaje claro».
 
-**Veredicto:** el trabajo actual **no basta** para declarar «cumplido» el anexo D. Calidad web. Sirve como **paquete fuerte de evidencia de contenido** (PDF/Word/Excel LC) que puede anexarse a muchos hitos de lenguaje/usabilidad editorial, pero hay **gaps obligatorios** antes de subir a la plataforma STD.
+**Veredicto (solo Contenido y lenguaje claro):** **parcialmente cumplido**, con cierre fuerte en trámites y **pendientes puntuales en www.inapi.cl** (§4 de [`informe-anexo-resumen-calidad-web.md`](../auditorias-finales/informe-anexo-resumen-calidad-web.md)). **PTD-D2.3-CL5** queda **sin evidencia** en esta muestra (SIMPLE no incluido en las 11 URLs).
 
-## Qué sí aporta el piloto (11 URLs + avisos)
+La conversión a **PDF** para STD sigue siendo obligatoria (pestaña Resumen del anexo).
 
-| Familia anexo | Cobertura aproximada del piloto |
-| --- | --- |
-| Contenido / lenguaje claro / jerga / datos clave | Alta — núcleo del checklist LC |
-| Formularios, confirmaciones, plazos, FAQ servicio | Alta en trámites (SIAC, portal, solicitud) |
-| Rótulos / CTA descriptivos | Alta (`LC-5.2.4-01`) |
-| Fecha de actualización en pie | Parcial/alta según URL (`LC-1.1.4-01`) |
-| Documentos PDF (peso/descripción) | Parcial (`LC-1.2.4-07/08`) |
-| Avisos de mantención (copy) | Nueva auditoría 130 avisos (solo texto) |
-| Evidencia en PDF de informe + Word de correcciones | Alineado a regla «evidencia en PDF» del Resumen del anexo (para hallazgos LC) |
+---
 
-## Gaps prioritarios (faltan para el anexo)
+## Qué aporta el piloto a los 29 hitos CL
 
-1. **Disponibilidad continua / uptime** — captura de herramienta (UptimeRobot/Freshping, 7–30 días). Cruzar ventanas con `Avisos Sistemas.xlsx` (ya auditado el copy; falta el informe de uptime).
-2. **Rendimiento** — PageSpeed Insight >60 desktop+móvil; peso home; tiempos de carga.
-3. **Validación técnica** — W3C HTML/CSS, UTF-8/`lang`, sin errores graves de consola JS, enlaces rotos.
-4. **HTTPS / TLS / redirecciones** — certificado válido, HTTP→HTTPS, www/non-www, dominios alternativos.
-5. **Accesibilidad instrumental** — contraste, zoom 200 %, teclado+foco visible, alt text sistemático (el LC toca algo de claridad, no sustituye auditoría a11y).
-6. **Arquitectura de información** — breadcrumbs, sitemap, ≤3 clics, menú persistente (parcialmente observado, sin medio de verificación dedicado).
-7. **Búsqueda** — caja visible, sin resultados, sugerencias (sobre todo D2.1).
-8. **Móvil / responsive** — capturas explícitas de viewport móvil.
-9. **Transparencia / datos abiertos / lobby** (D2.1) — fuera del alcance LC actual.
-10. **Grabaciones cortas** — cuando el medio lo pide: alojar en URL externa y citar en el PDF STD.
-11. **D2.3 SIMPLE** — solo si aplica; hoy no está en la muestra 11 URLs.
-12. **Hojas PA y Gestión del anexo** — oficios, madurez de datos, etc.: **fuera** del front; no las cubre este repo.
-
-## Avisos vs hito de disponibilidad
-
-- La auditoría `avisos-sistemas-tramites_2026-11-10` mejora el **copy** de los 130 avisos (21 plantillas; cada propuesta conserva los hechos y la fecha/hora de cada ID — C-2026-11-10a). Reemplaza a `avisos-sistemas-tramites_2026-11-09` (queda en historial).
-- **No reemplaza** el medio de verificación de uptime: hace falta el reporte de monitoreo + narrativa de ventanas anunciadas.
-
-## Recomendación de siguiente paso
-
-1. Empaquetar por URL (y avisos) un PDF STD con: informe LC + Word de correcciones + capturas ya generadas.  
-2. Abrir un backlog técnico solo para gaps 1–5 (uptime, PageSpeed, W3C, TLS, a11y).  
-3. No marcar hitos D. Calidad web como «cumplidos» hasta adjuntar esos medios.
-
-## Estado de entregables LC (esta iteración)
+| Familia (LC / evidencias) | PTD-D2.1-CL1 (sitio) | PTD-D2.2-CL5 (servicio digital) |
+| --- | --- | --- |
+| Checklist editorial / procedimiento LC | Hito 1 anexo | Hito 1 anexo |
+| Ortografía, gramática, actualización | Hitos 2, 5 | Hitos 2 |
+| Lenguaje claro, jerga, siglas, datos clave | Hitos 3, 4 | Hitos 3, 4 |
+| Condiciones de uso, privacidad, alineación, PDFs enlazados | Hitos 6–9 | Hitos 5–7 |
+| Contenidos sensibles / neutralidad / archivo no vigente | Hitos 10–13 | Hitos 8–9 |
+| Formularios, plazos, FAQ, rótulos en trámites | Parcial vía mismo LC en UI trámites | **Alto** en URL 10–11 (`10.` / `11.`) |
 
 | Entregable | Estado |
 | --- | --- |
-| SIAC Word agrupado (C-2026-11-09a) | Listo (65,7 %) |
-| Portal Word (URL 11) | Preexistente |
-| Avisos PDF/Word/Excel vía UI | JSON + Word listos (42,9 %, rechazado); PDF/Excel vía `/auditar/resultado?claudeAudit=avisos-sistemas-tramites_2026-11-10` |
-| Anexo completo STD | **Pendiente** (gaps arriba) |
+| Evidencias www parte1 + parte2 | Consolidados con capturas |
+| Evidencias tramites SIAC + portal | Cerrados |
+| Avisos sistemas (solo texto) | Auditoría 2026-11-10 |
+| D2.3-CL5 (SIMPLE) | **Fuera de muestra** — sin declarar cumplido |
+
+---
+
+## Gaps dentro de Contenido y lenguaje claro
+
+1. **PDF único por medio** — exportar Words/informes antes de STD.  
+2. **Captura de documento institucional** del checklist editorial (hitos 1 en CL1/CL5).  
+3. **Tres correcciones www sin evidencia final en producción** — fechas Novedades («de»), alineación en 2 noticias, pie «Actualización: DD de mes del AAAA».  
+4. **Observaciones en algunos Words** — filas con formato `Hito N — Criterio M:` sin pregunta LC insertada (patch incompleto).  
+5. **D2.3-CL5** — si aplica SIMPLE en el plan, requiere muestra y evidencias aparte.
+
+---
+
+## Fuera de este informe (otras subdimensiones D. Calidad web)
+
+Uptime, PageSpeed, W3C, TLS, búsqueda, móvil, OIRS, transparencia, etc. **no se exigen** para declarar avance en **Contenido y lenguaje claro**; corresponden a otras filas del anexo y a otros entregables institucionales.
+
+---
+
+## Recomendación
+
+1. Empaquetar en PDF por iniciativa: **CL1** (www) y **CL5** (tramites 10–11) con Words `docs/auditorias-finales/`.  
+2. Cerrar las **tres correcciones www** y refrescar capturas en parte1/2.  
+3. No reclamar **PTD-D2.3-CL5** hasta auditar servicios SIMPLE.  
+4. Completar columna Observaciones LC donde falte la pregunta textual (formato `Hito … — Criterio …`).
